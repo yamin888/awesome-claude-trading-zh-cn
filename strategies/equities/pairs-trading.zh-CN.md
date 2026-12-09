@@ -2,7 +2,7 @@
 
 # 配对交易
 
-> [English](pairs-trading.md) · [简体中文](pairs-trading.zh-CN.md)
+> [English](pairs-trading.en.md) &nbsp;·&nbsp; [简体中文](pairs-trading.md)
 
 > **当一对「双胞胎」分道扬镳时，赌它们会重新走到一起。**
 

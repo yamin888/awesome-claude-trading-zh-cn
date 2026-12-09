@@ -1,159 +1,157 @@
-# 🧰 Open-source libraries for quant trading
+# 🧰 量化交易开源库
 
-> [English](README.md) · [简体中文](README.zh-CN.md)
+一份精挑细选、有观点的清单。每个条目用一句话说明**什么时候该用它**。⭐ = 不错的起点。依赖某个项目之前，先在 GitHub 上看它最后一次提交的日期；很多交易库会悄悄停止维护。
 
-A curated, opinionated list. Each entry gets one line on **when you'd use it**. ⭐ = good starting point. Before depending on a project, check its last commit date on GitHub; many trading libraries go quiet.
-
-**Jump to:** [Backtesting](#backtesting--research-frameworks) · [Live trading & bots](#live-trading-engines--bots) · [Crypto](#crypto) · [Indicators](#indicators--technical-analysis) · [Performance & risk](#performance-risk--portfolio-analytics) · [Portfolio optimisation](#portfolio-optimisation) · [Pricing & derivatives](#pricing--derivatives) · [Data](#data-access) · [ML & AI](#machine-learning--ai) · [Time series](#time-series--statistics) · [Storage & compute](#storage--compute) · [Visualisation](#visualisation) · [AI agents](#ai-trading-agents)
+**快速跳转：** [回测](#backtesting--research-frameworks) · [实盘与机器人](#live-trading-engines--bots) · [加密](#crypto) · [指标](#indicators--technical-analysis) · [绩效与风险](#performance-risk--portfolio-analytics) · [组合优化](#portfolio-optimisation) · [定价与衍生品](#pricing--derivatives) · [数据](#data-access) · [机器学习与 AI](#machine-learning--ai) · [时间序列](#time-series--statistics) · [存储与计算](#storage--compute) · [可视化](#visualisation) · [AI Agent](#ai-trading-agents)
 
 > [!TIP]
-> Looking for tools that plug straight into **Claude Code**? See [MCP servers, skills & agents](../claude/mcp-skills-agents.md) and the full catalogue on **[quants.md](https://quants.md)**. For 93 open-source “hedge fund in a repo” systems with licences and activity ratings, see **[hft.md/open-hf](https://hft.md/open-hf/)**.
+> 想要能直接插进 **Claude Code** 的工具？见 [MCP 服务器、技能与 Agent](../claude/mcp-skills-agents.zh-CN.md) 以及 **[quants.md](https://quants.md)** 上的完整目录。想看 93 个带许可证与活跃度评级的开源「仓库里的对冲基金」系统，见 **[hft.md/open-hf](https://hft.md/open-hf/)**。
 
-## Backtesting & research frameworks
+## 回测与研究框架
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| ⭐ [backtesting.py](https://github.com/kernc/backtesting.py) | Python | You want a small, readable single-asset backtester; great first target for Claude-written strategies |
-| ⭐ [vectorbt](https://github.com/polakowo/vectorbt) | Python | You want to test thousands of parameter combos fast with pandas/NumPy/Numba |
-| [bt](https://github.com/pmorissette/bt) | Python | You think in portfolios and rebalancing “algos” rather than single trades |
-| [pysystemtrade](https://github.com/robcarver17/pysystemtrade) | Python | You want a full futures trend-following system in the style of Rob Carver's books |
-| [Backtrader](https://github.com/mementum/backtrader) | Python | You need an event-driven classic with lots of tutorials (development has slowed) |
-| [Zipline (reloaded)](https://github.com/stefan-jansen/zipline-reloaded) | Python | You want the Quantopian-style pipeline API, maintained by the ML4T author |
-| [PyBroker](https://github.com/edtechre/pybroker) | Python | You want ML-driven strategies with walk-forward and bootstrap metrics built in |
-| [QuantConnect LEAN](https://github.com/QuantConnect/Lean) | C# / Python | You want one engine for research, backtest and live across many asset classes |
-| [NautilusTrader](https://github.com/nautechsystems/nautilus_trader) | Rust / Python | You need high performance and identical code for backtest and live |
-| [hftbacktest](https://github.com/nkaz001/hftbacktest) | Rust / Python | You're testing HFT / market making with queue position and latency |
-| [Qlib](https://github.com/microsoft/qlib) | Python | You're doing ML factor research end-to-end (Microsoft) |
-| [cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | Python | You want multi-period optimisation + backtesting from Stanford's convex-optimisation group |
+| ⭐ [backtesting.py](https://github.com/kernc/backtesting.py) | Python | 想要一个小巧、易读的单资产回测器；给 Claude 写策略的好起点 |
+| ⭐ [vectorbt](https://github.com/polakowo/vectorbt) | Python | 想用 pandas/NumPy/Numba 快速测试成千上万的参数组合 |
+| [bt](https://github.com/pmorissette/bt) | Python | 你是按「组合 + 再平衡算法」思考，而不是按单笔交易 |
+| [pysystemtrade](https://github.com/robcarver17/pysystemtrade) | Python | 想要一套 Rob Carver 书里那种完整的期货趋势跟踪系统 |
+| [Backtrader](https://github.com/mementum/backtrader) | Python | 需要一个教程很多的经典事件驱动框架（开发已放缓） |
+| [Zipline (reloaded)](https://github.com/stefan-jansen/zipline-reloaded) | Python | 想要 Quantopian 风格的 pipeline API，由 ML4T 作者维护 |
+| [PyBroker](https://github.com/edtechre/pybroker) | Python | 想要内置前向滚动与 bootstrap 指标的 ML 驱动策略 |
+| [QuantConnect LEAN](https://github.com/QuantConnect/Lean) | C# / Python | 想用同一个引擎做研究、回测和实盘，覆盖多种资产类别 |
+| [NautilusTrader](https://github.com/nautechsystems/nautilus_trader) | Rust / Python | 需要高性能，且回测与实盘用同一份代码 |
+| [hftbacktest](https://github.com/nkaz001/hftbacktest) | Rust / Python | 你在测试带队列位置与延迟的高频 / 做市策略 |
+| [Qlib](https://github.com/microsoft/qlib) | Python | 你在做端到端的 ML 因子研究（微软） |
+| [cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | Python | 想要斯坦福凸优化组的多期优化 + 回测 |
 
-## Live trading engines & bots
+## 实盘引擎与机器人
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| [Hummingbot](https://github.com/hummingbot/hummingbot) | Python | Market making and arbitrage on CEXs and DEXs |
-| [Lumibot](https://github.com/Lumiwealth/lumibot) | Python | Simple path from backtest to live on several brokers |
-| [vn.py](https://github.com/vnpy/vnpy) | Python | Full-featured platform popular in Chinese markets |
-| [ib_async](https://github.com/ib-api-reloaded/ib_async) | Python | Talking to Interactive Brokers from Python (successor of ib_insync) |
-| [alpaca-py](https://github.com/alpacahq/alpaca-py) | Python | Official Alpaca SDK, with free paper trading |
+| [Hummingbot](https://github.com/hummingbot/hummingbot) | Python | 在中心化与去中心化交易所做市和套利 |
+| [Lumibot](https://github.com/Lumiwealth/lumibot) | Python | 从回测到实盘的简单路径，支持多家券商 |
+| [vn.py](https://github.com/vnpy/vnpy) | Python | 在国内市场很受欢迎的全功能平台 |
+| [ib_async](https://github.com/ib-api-reloaded/ib_async) | Python | 从 Python 对接 Interactive Brokers（ib_insync 的后继者） |
+| [alpaca-py](https://github.com/alpacahq/alpaca-py) | Python | 官方 Alpaca SDK，含免费模拟交易 |
 
-## Crypto
+## 加密
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| ⭐ [CCXT](https://github.com/ccxt/ccxt) | JS / Python / more | One API for 100+ exchanges: data, orders, funding |
-| [Freqtrade](https://github.com/freqtrade/freqtrade) | Python | A complete crypto bot with backtesting, hyper-optimisation and dry-run |
-| [Jesse](https://github.com/jesse-ai/jesse) | Python | Clean research → live workflow for crypto strategies |
-| [Cryptofeed](https://github.com/bmoscon/cryptofeed) | Python | Normalised real-time websocket feeds from many exchanges |
-| [OctoBot](https://github.com/Drakkar-Software/OctoBot) | Python | Configurable bot with a web interface |
+| ⭐ [CCXT](https://github.com/ccxt/ccxt) | JS / Python / 更多 | 一个 API 打通 100+ 交易所：数据、下单、资金费 |
+| [Freqtrade](https://github.com/freqtrade/freqtrade) | Python | 完整的加密机器人，含回测、超参数优化和 dry-run |
+| [Jesse](https://github.com/jesse-ai/jesse) | Python | 干净的「研究 → 实盘」加密策略工作流 |
+| [Cryptofeed](https://github.com/bmoscon/cryptofeed) | Python | 来自多家交易所的归一化实时 websocket 数据流 |
+| [OctoBot](https://github.com/Drakkar-Software/OctoBot) | Python | 带网页界面的可配置机器人 |
 
-## Indicators & technical analysis
+## 指标与技术分析
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| [TA-Lib (Python wrapper)](https://github.com/TA-Lib/ta-lib-python) | C / Python | The standard library of 150+ indicators, fast |
-| [pandas-ta-classic](https://github.com/xgboosted/pandas-ta-classic) | Python | Indicators directly on pandas DataFrames (community-maintained fork) |
-| [ta](https://github.com/bukosabino/ta) | Python | Lightweight pure-pandas indicators |
+| [TA-Lib（Python 包装）](https://github.com/TA-Lib/ta-lib-python) | C / Python | 150+ 指标的标准库，速度快 |
+| [pandas-ta-classic](https://github.com/xgboosted/pandas-ta-classic) | Python | 直接在 pandas DataFrame 上算指标（社区维护的分支） |
+| [ta](https://github.com/bukosabino/ta) | Python | 轻量级、纯 pandas 的指标 |
 
-## Performance, risk & portfolio analytics
+## 绩效、风险与组合分析
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| ⭐ [QuantStats](https://github.com/ranaroussi/quantstats) | Python | One line to get a full tear sheet of a return series |
-| [ffn](https://github.com/pmorissette/ffn) | Python | Quick performance statistics and helpers |
-| [empyrical-reloaded](https://github.com/stefan-jansen/empyrical-reloaded) | Python | Standard risk/return metrics (maintained fork) |
-| [pyfolio-reloaded](https://github.com/stefan-jansen/pyfolio-reloaded) | Python | Classic Quantopian-style tear sheets (maintained fork) |
+| ⭐ [QuantStats](https://github.com/ranaroussi/quantstats) | Python | 一行代码生成一条收益曲线的完整分析报告 |
+| [ffn](https://github.com/pmorissette/ffn) | Python | 快速绩效统计与小工具 |
+| [empyrical-reloaded](https://github.com/stefan-jansen/empyrical-reloaded) | Python | 标准的风险/收益指标（维护分支） |
+| [pyfolio-reloaded](https://github.com/stefan-jansen/pyfolio-reloaded) | Python | 经典的 Quantopian 风格分析报告（维护分支） |
 
-## Portfolio optimisation
+## 组合优化
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| ⭐ [skfolio](https://github.com/skfolio/skfolio) | Python | Scikit-learn-style portfolio models with proper cross-validation |
-| [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt) | Python | Mean-variance, Black–Litterman, HRP in a few lines |
-| [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | Python | Dozens of risk measures (CVaR, drawdown) and risk-parity variants |
+| ⭐ [skfolio](https://github.com/skfolio/skfolio) | Python | Scikit-learn 风格的组合模型，带正确的交叉验证 |
+| [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt) | Python | 几行代码搞定均值方差、Black–Litterman、HRP |
+| [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | Python | 数十种风险度量（CVaR、回撤）与风险平价变体 |
 
-## Pricing & derivatives
+## 定价与衍生品
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| [QuantLib](https://github.com/lballabio/QuantLib) | C++ (Python bindings) | Industrial-grade pricing of bonds, swaps, options |
-| [FinancePy](https://github.com/domokane/FinancePy) | Python | Readable pricing and risk for fixed income, equity, FX, credit derivatives |
-| [py_vollib](https://github.com/vollib/py_vollib) | Python | Fast Black–Scholes, implied vol and Greeks |
+| [QuantLib](https://github.com/lballabio/QuantLib) | C++（Python 绑定） | 工业级债券、互换、期权定价 |
+| [FinancePy](https://github.com/domokane/FinancePy) | Python | 易读的固收、股票、外汇、信用衍生品定价与风险 |
+| [py_vollib](https://github.com/vollib/py_vollib) | Python | 快速的 Black–Scholes、隐含波动率与希腊字母 |
 
-## Data access
+## 数据获取
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| ⭐ [yfinance](https://github.com/ranaroussi/yfinance) | Python | Free daily/intraday prices from Yahoo (unofficial; fine for learning) |
-| [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | One interface to dozens of data providers |
-| [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED, Fama–French factors and other remote sources |
-| [edgartools](https://github.com/dgunning/edgartools) | Python | SEC filings, XBRL fundamentals, 13F, insider trades |
-| [AKShare](https://github.com/akfamily/akshare) | Python | Huge free catalogue, strongest on Chinese markets |
-| [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | Finding tickers: 300k+ symbols categorised |
-| [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | Transparent ratios and models from raw statements |
+| ⭐ [yfinance](https://github.com/ranaroussi/yfinance) | Python | 从 Yahoo 拿免费日线/日内价格（非官方；学习够用） |
+| [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | 一个界面接通数十个数据源 |
+| [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED、Fama–French 因子等远程数据源 |
+| [edgartools](https://github.com/dgunning/edgartools) | Python | SEC 文件、XBRL 基本面、13F、内部人交易 |
+| [AKShare](https://github.com/akfamily/akshare) | Python | 庞大的免费数据目录，在国内市场最强 |
+| [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | 查找代码：30 万+ 已分类的标的 |
+| [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | 从原始报表算出透明的比率与模型 |
 
-More: [data sources guide](data-sources.md)
+更多：[数据源指南](data-sources.zh-CN.md)
 
-## Machine learning & AI
+## 机器学习与 AI
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| [scikit-learn](https://github.com/scikit-learn/scikit-learn) | Python | Linear models, trees, pipelines: start here |
-| [LightGBM](https://github.com/microsoft/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | Gradient boosting on tabular features |
-| [PyTorch](https://github.com/pytorch/pytorch) | Python | Deep learning when you really need it |
-| [Machine Learning for Trading (code)](https://github.com/stefan-jansen/machine-learning-for-trading) | Python | Hundreds of notebooks accompanying the ML4T book |
-| [FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Python | Reinforcement-learning trading experiments |
-| [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | Python | Open financial language models and datasets |
+| [scikit-learn](https://github.com/scikit-learn/scikit-learn) | Python | 线性模型、树、管线：从这里开始 |
+| [LightGBM](https://github.com/microsoft/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | 表格特征上的梯度提升 |
+| [PyTorch](https://github.com/pytorch/pytorch) | Python | 真正需要时的深度学习 |
+| [Machine Learning for Trading（代码）](https://github.com/stefan-jansen/machine-learning-for-trading) | Python | 陪伴 ML4T 书的数百个 notebook |
+| [FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Python | 强化学习交易实验 |
+| [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | Python | 开放的金融语言模型与数据集 |
 
-## Time series & statistics
+## 时间序列与统计
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| ⭐ [statsmodels](https://github.com/statsmodels/statsmodels) | Python | Regressions with t-stats, ADF tests, ARIMA, cointegration |
-| [arch](https://github.com/bashtage/arch) | Python | GARCH models, bootstraps, unit-root tests |
-| [Prophet](https://github.com/facebook/prophet) | Python | Business-style forecasting with seasonality (rarely useful for returns) |
-| [tsfresh](https://github.com/blue-yonder/tsfresh) | Python | Automatic time-series feature extraction |
+| ⭐ [statsmodels](https://github.com/statsmodels/statsmodels) | Python | 带 t 统计量的回归、ADF 检验、ARIMA、协整 |
+| [arch](https://github.com/bashtage/arch) | Python | GARCH 模型、bootstrap、单位根检验 |
+| [Prophet](https://github.com/facebook/prophet) | Python | 带季节性的商业式预测（对收益很少有用） |
+| [tsfresh](https://github.com/blue-yonder/tsfresh) | Python | 自动的时间序列特征提取 |
 
-## Storage & compute
+## 存储与计算
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| ⭐ [DuckDB](https://github.com/duckdb/duckdb) | C++ | Fast SQL over parquet files on your laptop |
-| [ArcticDB](https://github.com/man-group/ArcticDB) | C++ / Python | Versioned, high-performance time-series storage (Man Group) |
-| [Polars](https://github.com/pola-rs/polars) | Rust / Python | A much faster DataFrame engine for big datasets |
-| [Ray](https://github.com/ray-project/ray) / [Dask](https://github.com/dask/dask) | Python | Parallelising large parameter sweeps |
+| ⭐ [DuckDB](https://github.com/duckdb/duckdb) | C++ | 在笔记本上对 parquet 文件跑快速 SQL |
+| [ArcticDB](https://github.com/man-group/ArcticDB) | C++ / Python | 带版本、高性能的时间序列存储（Man Group） |
+| [Polars](https://github.com/pola-rs/polars) | Rust / Python | 面向大数据集的快得多的 DataFrame 引擎 |
+| [Ray](https://github.com/ray-project/ray) / [Dask](https://github.com/dask/dask) | Python | 并行化大规模参数扫描 |
 
-## Visualisation
+## 可视化
 
-| Project | Lang | Use it when… |
+| 项目 | 语言 | 何时用它 |
 |---|---|---|
-| [mplfinance](https://github.com/matplotlib/mplfinance) | Python | Candlestick charts with matplotlib |
-| [Plotly](https://github.com/plotly/plotly.py) | Python | Interactive charts and dashboards |
-| [Lightweight Charts](https://github.com/tradingview/lightweight-charts) | JS | TradingView-style charts in your own web app |
-| [Streamlit](https://github.com/streamlit/streamlit) | Python | Turn a research script into a dashboard in minutes |
+| [mplfinance](https://github.com/matplotlib/mplfinance) | Python | 用 matplotlib 画 K 线图 |
+| [Plotly](https://github.com/plotly/plotly.py) | Python | 交互式图表与看板 |
+| [Lightweight Charts](https://github.com/tradingview/lightweight-charts) | JS | 在你自己网页里放 TradingView 风格的图表 |
+| [Streamlit](https://github.com/streamlit/streamlit) | Python | 几分钟把研究脚本变成看板 |
 
-## AI trading agents
+## AI 交易 Agent
 
-| Project | Use it when… |
+| 项目 | 何时用它 |
 |---|---|
-| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | Studying multi-agent trading desks (analysts, researchers, trader, risk) |
-| [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | Learning how investor-persona agents debate (education only) |
+| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 研究多 Agent 交易台（分析师、研究员、交易员、风控） |
+| [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 了解「投资者人设」Agent 如何辩论（仅供学习） |
 
-The full, tagged list of agents is on **[quants.md/agents](https://quants.md/agents/)**.
+完整、带标签的 Agent 清单在 **[quants.md/agents](https://quants.md/agents/)**。
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20choosing%20a%20Python%20backtesting%20framework.%20Compare%20backtesting.py%2C%20vectorbt%2C%20bt%2C%20Backtrader%2C%20Zipline-reloaded%2C%20LEAN%20and%20NautilusTrader%20on%3A%20learning%20curve%2C%20speed%2C%20multi-asset%20support%2C%20live-trading%20path%2C%20maintenance%20status%2C%20and%20best%20use%20case.%20Recommend%20one%20for%20a%20beginner%2C%20one%20for%20factor%20research%20and%20one%20for%20crypto%20live%20trading.%20Note%20that%20maintenance%20status%20may%20have%20changed%20and%20tell%20me%20how%20to%20check.)
 
 > [!TIP]
-> **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  
-> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · maths in 3D at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**
+> **觉得有用？** 我几乎每天都在 𝕏 上发布一个新的免费量化 / Claude 交易资源。  
+> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学在 **[hft.md](https://hft.md)** · Claude Code 工具在 **[quants.md](https://quants.md)**
 
 ---
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 
-<sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
+<sub>由 <a href="https://x.com/RitOnchain">@RitOnchain</a> 制作 · 在 <a href="https://hft.md">hft.md</a> 学数学 · Claude Code 交易工具在 <a href="https://quants.md">quants.md</a> · 仅供教育，非投资建议</sub>
 
 </div>

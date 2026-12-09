@@ -1,4 +1,4 @@
-<sub>[基础](README.zh-CN.md) · [English](statistics.md) | [简体中文](statistics.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](statistics.en.md) | [简体中文](statistics.md)</sub>
 
 # 📊 面向交易者的统计
 

@@ -1,4 +1,4 @@
-<sub>[回测](README.zh-CN.md) · [English](metrics.md)</sub>
+<sub>[回测](README.zh-CN.md) · [English](metrics.en.md)</sub>
 
 # 📏 真正重要的指标
 

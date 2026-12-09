@@ -2,7 +2,7 @@
 
 # 双动量
 
-> [English](dual-momentum.md) · [简体中文](dual-momentum.zh-CN.md)
+> [English](dual-momentum.en.md) &nbsp;·&nbsp; [简体中文](dual-momentum.md)
 
 > **在美国和全球股票里选更强的那个，而且只有在它跑赢现金时才持有。**
 

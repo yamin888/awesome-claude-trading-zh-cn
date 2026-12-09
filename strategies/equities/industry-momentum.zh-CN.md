@@ -2,7 +2,7 @@
 
 # 行业 / 板块动量
 
-> [English](industry-momentum.md) · [简体中文](industry-momentum.zh-CN.md)
+> [English](industry-momentum.en.md) &nbsp;·&nbsp; [简体中文](industry-momentum.md)
 
 > **轮动到一直在领涨的板块。**
 

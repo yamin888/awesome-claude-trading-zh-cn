@@ -1,4 +1,4 @@
-<sub>[学习资源](README.zh-CN.md) · [English](blogs-and-podcasts.md)</sub>
+<sub>[学习资源](README.zh-CN.md) · [English](blogs-and-podcasts.en.md)</sub>
 
 # 📰 博客、通讯与播客
 

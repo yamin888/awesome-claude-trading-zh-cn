@@ -2,7 +2,7 @@
 
 # 外汇 carry 交易
 
-> [English](fx-carry.md) · [简体中文](fx-carry.zh-CN.md)
+> [English](fx-carry.en.md) &nbsp;·&nbsp; [简体中文](fx-carry.md)
 
 > **借入低息货币，投资高息货币。**
 

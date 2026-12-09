@@ -2,7 +2,7 @@
 
 # 价值（账面市值比）
 
-> [English](value-book-to-market.md) · [简体中文](value-book-to-market.zh-CN.md)
+> [English](value-book-to-market.en.md) &nbsp;·&nbsp; [简体中文](value-book-to-market.md)
 
 > **长期来看，便宜股跑赢昂贵股。**
 

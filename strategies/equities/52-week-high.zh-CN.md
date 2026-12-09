@@ -2,7 +2,7 @@
 
 # 52 周新高动量
 
-> [English](52-week-high.md) · [简体中文](52-week-high.zh-CN.md)
+> [English](52-week-high.en.md) &nbsp;·&nbsp; [简体中文](52-week-high.md)
 
 > **接近 52 周新高的股票往往会继续缓慢上涨。**
 

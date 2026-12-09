@@ -1,90 +1,88 @@
-<sub>[Foundations](README.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](statistics.en.md) | [简体中文](statistics.md)</sub>
 
-# 📊 Statistics for traders
+# 📊 面向交易者的统计
 
-> [English](statistics.md) · [简体中文](statistics.zh-CN.md)
-
-Statistics tells you whether your edge is real or luck, and how much data you need to know.
+统计告诉你：你的优势是真的还是运气，以及你需要多少数据才能确定。
 
 ---
 
-## Law of large numbers and the CLT
+## 大数定律与中心极限定理
 
-**Law of large numbers:** the average of many independent bets converges to the expected value. One great month tells you almost nothing; hundreds of trades start to.
+**大数定律：** 大量独立下注的平均值会收敛到期望值。一个辉煌的月份几乎什么都说明不了；成百上千笔交易才开始有说服力。
 
-**Central limit theorem:** averages of many random things are roughly normally distributed, which lets us build confidence intervals around a strategy's mean return.
+**中心极限定理：** 许多随机事物的平均值近似服从正态分布，这让我们能围绕策略的平均收益构造置信区间。
 
-📘 [Lesson 06 · LLN & CLT](https://hft.md/learn/lln-clt/) · [LLN formula](https://hft.md/formulas/probability/law-of-large-numbers/) · [CLT formula](https://hft.md/formulas/probability/central-limit-theorem/)
+📘 [第 06 课 · 大数定律与 CLT](https://hft.md/learn/lln-clt/) · [大数定律公式](https://hft.md/formulas/probability/law-of-large-numbers/) · [CLT 公式](https://hft.md/formulas/probability/central-limit-theorem/)
 
 ---
 
-## Confidence intervals and t-statistics
+## 置信区间与 t 统计量
 
-The standard error of a mean shrinks with √n: SE = σ / √n.
+均值的标准误按 √n 缩小：SE = σ / √n。
 
-For a strategy measured in years, a handy rule:
+对以「年」为单位衡量的策略，有个好用的经验法则：
 
-> **t-stat ≈ Sharpe ratio × √(number of years)**
+> **t 统计量 ≈ 夏普比率 × √(年数)**
 
-| Annual Sharpe | Years for t = 2 | What that means |
+| 年化夏普 | 达到 t = 2 所需年数 | 含义 |
 |---|---|---|
-| 2.0 | 1 | Strong edges show up fast |
-| 1.0 | 4 | A good strategy needs years of evidence |
-| 0.5 | 16 | Most published factors live here |
-| 0.3 | 44 | You may never prove it from data alone |
+| 2.0 | 1 | 强优势很快显现 |
+| 1.0 | 4 | 好策略需要多年证据 |
+| 0.5 | 16 | 大多数公开因子就在这里 |
+| 0.3 | 44 | 你可能永远无法仅凭数据证明它 |
 
-So the time to “prove” an edge is roughly **(2 / Sharpe)² years**. A t-stat of 2 is the bare minimum, and after testing many ideas you need **more** (see multiple testing below).
+所以「证明」一个优势所需时间大约是 **(2 / 夏普)² 年**。t = 2 是底线，而且在你测试了很多想法之后，你需要**更高**的门槛（见下面的多重检验）。
 
-📘 [Lesson 07 · Confidence intervals](https://hft.md/learn/confidence-intervals/) · [Standard error](https://hft.md/formulas/statistics/standard-error/) · [t-statistic](https://hft.md/formulas/statistics/t-statistic/) · [√n rule](https://hft.md/formulas/statistics/sqrt-n-rule/) · [p-value](https://hft.md/formulas/statistics/p-value/)
+📘 [第 07 课 · 置信区间](https://hft.md/learn/confidence-intervals/) · [标准误](https://hft.md/formulas/statistics/standard-error/) · [t 统计量](https://hft.md/formulas/statistics/t-statistic/) · [√n 法则](https://hft.md/formulas/statistics/sqrt-n-rule/) · [p 值](https://hft.md/formulas/statistics/p-value/)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=My%20strategy%20has%20an%20annualised%20Sharpe%20of%200.8%20over%206%20years%20of%20daily%20data.%20Compute%20its%20approximate%20t-stat%2C%20a%2095%25%20confidence%20interval%20for%20the%20Sharpe%2C%20and%20explain%20whether%20I%20should%20trust%20it.%20Then%20explain%20how%20the%20answer%20changes%20if%20I%20tested%2050%20variations%20before%20picking%20this%20one.)
 
 ---
 
-## Multiple testing (the silent killer)
+## 多重检验（无声的杀手）
 
-Test 20 random strategies and, on average, one will look “significant at 5%” by pure luck. Test 1,000 parameter combinations and the best will look brilliant. This is **data snooping**, and it's the #1 reason backtests fail live.
+测试 20 个随机策略，平均会有一个仅凭运气就「在 5% 水平显著」。测试 1000 个参数组合，最好的那个会看起来惊艳。这就是**数据窥探**，也是回测实盘失败的第一大原因。
 
-Defences:
-- Decide the hypothesis **before** looking at results; write it down.
-- Keep an untouched **hold-out** period; look at it once.
-- Raise the bar: many researchers argue a new factor needs t > 3, not t > 2.
-- Count every variation you tried and report it.
+防御手段：
+- 在**看结果之前**先定好假设，并写下来。
+- 留一段不触碰的**样本外**时期，只看一次。
+- 提高门槛：许多研究者认为新因子需要 t > 3，而非 t > 2。
+- 统计你试过的每一个变体并如实报告。
 
-More: [backtesting pitfalls](../backtesting/pitfalls.md#5-data-snooping--p-hacking)
+更多： [回测陷阱](../backtesting/pitfalls.md#5-data-snooping--p-hacking)
 
 ---
 
-## Regression
+## 回归
 
-**Intuition:** find the straight line that best explains Y from X. In trading, used to estimate beta, hedge ratios, factor exposures and alpha.
+**直觉：** 找到最能从 X 解释 Y 的那条直线。交易里用来估计 beta、对冲比率、因子暴露和 alpha。
 
 y = α + β·x + ε
 
-- **β (beta):** sensitivity. Stock beta to the market, hedge ratio in pairs trading.
-- **α (alpha):** what's left after accounting for exposures. A real “edge” shows up as positive α with a decent t-stat.
-- **R²:** fraction of variance explained.
+- **β（beta）：** 敏感度。股票的 beta 相对市场，配对交易中的对冲比率。
+- **α（alpha）：** 扣除各种暴露后剩下的部分。真正的「优势」表现为正的 α 且有不错的 t 统计量。
+- **R²：** 被解释的方差比例。
 
-📘 [Lesson 10 · Regression](https://hft.md/learn/regression/) · [OLS slope](https://hft.md/formulas/regression/ols-slope/) · [R²](https://hft.md/formulas/regression/r-squared/) · [Lesson 13 · Econometrics](https://hft.md/learn/econometrics/)
+📘 [第 10 课 · 回归](https://hft.md/learn/regression/) · [OLS 斜率](https://hft.md/formulas/regression/ols-slope/) · [R²](https://hft.md/formulas/regression/r-squared/) · [第 13 课 · 计量经济学](https://hft.md/learn/econometrics/)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20Python%20that%20regresses%20my%20strategy%27s%20daily%20returns%20on%20the%20S%26P%20500%20%28SPY%29%20returns%20using%20statsmodels%2C%20reports%20alpha%20%28annualised%29%2C%20beta%2C%20their%20t-stats%20and%20R%C2%B2%2C%20and%20explains%20in%20plain%20English%20whether%20the%20strategy%20has%20real%20alpha%20or%20is%20just%20leveraged%20market%20exposure.)
 
 ---
 
-**Next:** [⏱️ Time series →](time-series.md)
+**下一页：** [⏱️ 时间序列 →](time-series.zh-CN.md)
 
 > [!TIP]
-> **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  
-> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · maths in 3D at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**
+> **觉得有用？** 我几乎每天都在 𝕏 上发布一个新的免费量化 / Claude 交易资源。  
+> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学在 **[hft.md](https://hft.md)** · Claude Code 工具在 **[quants.md](https://quants.md)**
 
 ---
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 
-<sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
+<sub>由 <a href="https://x.com/RitOnchain">@RitOnchain</a> 制作 · 在 <a href="https://hft.md">hft.md</a> 学数学 · Claude Code 交易工具在 <a href="https://quants.md">quants.md</a> · 仅供教育，非投资建议</sub>
 
 </div>

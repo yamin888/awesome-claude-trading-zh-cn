@@ -2,7 +2,7 @@
 
 用大白话解释的术语。📘 链接会打开 [hft.md](https://hft.md/formulas/) 上的交互式公式。
 
-> [English](glossary.md) · 简体中文
+> [English](glossary.en.md) · 简体中文
 
 **快速跳转：** [A–C](#ac) · [D–G](#dg) · [H–L](#hl) · [M–O](#mo) · [P–R](#pr) · [S–T](#st) · [U–Z](#uz)
 

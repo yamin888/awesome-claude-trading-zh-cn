@@ -2,7 +2,7 @@
 
 # 低波动异象
 
-> [English](low-volatility.md) · [简体中文](low-volatility.zh-CN.md)
+> [English](low-volatility.en.md) &nbsp;·&nbsp; [简体中文](low-volatility.md)
 
 > **无聊、平静的股票收益和高波动的股票差不多，风险却更小。**
 

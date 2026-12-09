@@ -1,4 +1,4 @@
-<sub>[工具](README.zh-CN.md) · [English](free-alternatives.md)</sub>
+<sub>[工具](README.zh-CN.md) · [English](free-alternatives.en.md)</sub>
 
 # 💸 昂贵工具的免费替代品
 

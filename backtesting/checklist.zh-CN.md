@@ -1,4 +1,4 @@
-<sub>[回测](README.zh-CN.md) · [English](checklist.md)</sub>
+<sub>[回测](README.zh-CN.md) · [English](checklist.en.md)</sub>
 
 # ✅ 回测上线前检查清单
 

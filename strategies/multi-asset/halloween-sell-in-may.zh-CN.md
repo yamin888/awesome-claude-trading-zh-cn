@@ -2,7 +2,7 @@
 
 # 万圣节效应（「五月卖出」）
 
-> [English](halloween-sell-in-may.md) · [简体中文](halloween-sell-in-may.zh-CN.md)
+> [English](halloween-sell-in-may.en.md) &nbsp;·&nbsp; [简体中文](halloween-sell-in-may.md)
 
 > **股票的收益大部分来自 11 月到次年 4 月。**
 

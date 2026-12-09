@@ -1,4 +1,4 @@
-<sub>[策略](../README.zh-CN.md) · [English](README.md) | [简体中文](README.zh-CN.md)</sub>
+<sub>[策略](../README.zh-CN.md) · [English](README.en.md) | [简体中文](README.md)</sub>
 
 # 🪙 加密
 

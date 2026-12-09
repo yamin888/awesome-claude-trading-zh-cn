@@ -1,4 +1,4 @@
-<sub>[基础](README.zh-CN.md) · [English](time-series.md) | [简体中文](time-series.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](time-series.en.md) | [简体中文](time-series.md)</sub>
 
 # ⏱️ 面向交易者的时间序列
 

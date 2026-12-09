@@ -1,4 +1,4 @@
-<sub>[链上量化](README.zh-CN.md) · [English](defi-and-amms.md)</sub>
+<sub>[链上量化](README.zh-CN.md) · [English](defi-and-amms.en.md)</sub>
 
 # 🔄 面向量化交易者的 DeFi 与 AMM
 

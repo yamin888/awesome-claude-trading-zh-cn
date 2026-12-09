@@ -2,7 +2,7 @@
 
 # 货币价值（PPP）
 
-> [English](currency-value.md) · [简体中文](currency-value.zh-CN.md)
+> [English](currency-value.en.md) &nbsp;·&nbsp; [简体中文](currency-value.md)
 
 > **买入相对公允价值便宜的货币，卖出贵的。**
 

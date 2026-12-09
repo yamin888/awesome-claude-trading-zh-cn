@@ -2,7 +2,7 @@
 
 # 应计异象
 
-> [English](accrual-anomaly.md) · [简体中文](accrual-anomaly.zh-CN.md)
+> [English](accrual-anomaly.en.md) &nbsp;·&nbsp; [简体中文](accrual-anomaly.md)
 
 > **有现金支撑的盈利胜过由会计应计堆出来的盈利。**
 

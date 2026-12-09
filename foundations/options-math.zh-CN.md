@@ -1,4 +1,4 @@
-<sub>[基础](README.zh-CN.md) · [English](options-math.md) | [简体中文](options-math.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](options-math.en.md) | [简体中文](options-math.md)</sub>
 
 # 🎢 面向交易者的期权数学
 

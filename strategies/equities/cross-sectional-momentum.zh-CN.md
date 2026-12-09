@@ -2,7 +2,7 @@
 
 # 横截面动量
 
-> [English](cross-sectional-momentum.md) · [简体中文](cross-sectional-momentum.zh-CN.md)
+> [English](cross-sectional-momentum.en.md) &nbsp;·&nbsp; [简体中文](cross-sectional-momentum.md)
 
 > **买入最近的赢家，卖出最近的输家。**
 

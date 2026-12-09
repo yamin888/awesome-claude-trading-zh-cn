@@ -2,7 +2,7 @@
 
 # 做空量信号
 
-> [English](short-interest.md) · [简体中文](short-interest.zh-CN.md)
+> [English](short-interest.en.md) &nbsp;·&nbsp; [简体中文](short-interest.md)
 
 > **被大量做空的股票往往跑输；几乎没人做空的反而不错。**
 

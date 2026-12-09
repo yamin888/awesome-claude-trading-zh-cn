@@ -2,7 +2,7 @@
 
 # 最优执行（VWAP / 执行落差）
 
-> [English](optimal-execution.md) · [简体中文](optimal-execution.zh-CN.md)
+> [English](optimal-execution.en.md) &nbsp;·&nbsp; [简体中文](optimal-execution.md)
 
 > **如何在不把价格朝不利方向推动的情况下买入大仓位。**
 

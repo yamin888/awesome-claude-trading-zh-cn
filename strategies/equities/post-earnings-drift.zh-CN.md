@@ -2,7 +2,7 @@
 
 # 财报后漂移（PEAD）
 
-> [English](post-earnings-drift.md) · [简体中文](post-earnings-drift.zh-CN.md)
+> [English](post-earnings-drift.en.md) &nbsp;·&nbsp; [简体中文](post-earnings-drift.md)
 
 > **财报大超预期后，价格会朝同一方向连续漂移好几周。**
 

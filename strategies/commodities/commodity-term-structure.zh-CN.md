@@ -2,7 +2,7 @@
 
 # 商品 carry（期限结构）
 
-> [English](commodity-term-structure.md) · [简体中文](commodity-term-structure.zh-CN.md)
+> [English](commodity-term-structure.en.md) &nbsp;·&nbsp; [简体中文](commodity-term-structure.md)
 
 > **买入处于现货升水（backwardation）的商品，做空处于期货升水（contango）的商品。**
 

@@ -2,7 +2,7 @@
 
 # 月初效应
 
-> [English](turn-of-the-month.md) · [简体中文](turn-of-the-month.zh-CN.md)
+> [English](turn-of-the-month.en.md) &nbsp;·&nbsp; [简体中文](turn-of-the-month.md)
 
 > **股市的大部分涨幅集中在月末前后。**
 

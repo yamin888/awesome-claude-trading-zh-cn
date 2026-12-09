@@ -2,7 +2,7 @@
 
 # 资金费率 carry / 现货期货套利
 
-> [English](funding-rate-basis.md) · [简体中文](funding-rate-basis.zh-CN.md)
+> [English](funding-rate-basis.en.md) &nbsp;·&nbsp; [简体中文](funding-rate-basis.md)
 
 > **持有现货，做空永续，收取资金费率。**
 

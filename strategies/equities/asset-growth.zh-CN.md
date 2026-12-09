@@ -2,7 +2,7 @@
 
 # 资产增长效应
 
-> [English](asset-growth.md) · [简体中文](asset-growth.zh-CN.md)
+> [English](asset-growth.en.md) &nbsp;·&nbsp; [简体中文](asset-growth.md)
 
 > **资产负债表快速膨胀的公司往往令人失望。**
 

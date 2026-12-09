@@ -2,7 +2,7 @@
 
 # 预测市场错误定价
 
-> [English](prediction-market-mispricing.md) · [简体中文](prediction-market-mispricing.zh-CN.md)
+> [English](prediction-market-mispricing.en.md) &nbsp;·&nbsp; [简体中文](prediction-market-mispricing.md)
 
 > **价格就是概率：当你的概率更准时就交易。**
 

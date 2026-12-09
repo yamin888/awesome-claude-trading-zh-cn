@@ -1,4 +1,4 @@
-<sub>[基础](README.zh-CN.md) · [English](machine-learning.md) | [简体中文](machine-learning.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](machine-learning.en.md) | [简体中文](machine-learning.md)</sub>
 
 # 🤖 面向交易者的机器学习（但别骗自己）
 

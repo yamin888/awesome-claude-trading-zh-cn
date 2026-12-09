@@ -1,4 +1,4 @@
-<sub>[基础](README.zh-CN.md) · [English](probability.md) | [简体中文](probability.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](probability.en.md) | [简体中文](probability.md)</sub>
 
 # 🎲 面向交易者的概率
 

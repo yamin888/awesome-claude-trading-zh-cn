@@ -2,7 +2,7 @@
 
 # 处处价值 + 动量
 
-> [English](value-and-momentum-everywhere.md) · [简体中文](value-and-momentum-everywhere.zh-CN.md)
+> [English](value-and-momentum-everywhere.en.md) &nbsp;·&nbsp; [简体中文](value-and-momentum-everywhere.md)
 
 > **在每个资产类别里结合便宜和趋势；它们互相保护。**
 

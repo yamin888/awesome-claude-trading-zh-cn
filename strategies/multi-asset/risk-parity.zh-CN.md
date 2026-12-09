@@ -2,7 +2,7 @@
 
 # 风险平价
 
-> [English](risk-parity.md) · [简体中文](risk-parity.zh-CN.md)
+> [English](risk-parity.en.md) &nbsp;·&nbsp; [简体中文](risk-parity.md)
 
 > **在资产类别之间平衡风险，而不是平衡资金。**
 

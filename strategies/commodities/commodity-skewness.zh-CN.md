@@ -2,7 +2,7 @@
 
 # 商品偏度
 
-> [English](commodity-skewness.md) · [简体中文](commodity-skewness.zh-CN.md)
+> [English](commodity-skewness.en.md) &nbsp;·&nbsp; [简体中文](commodity-skewness.md)
 
 > **做空那些「彩票型」商品，买入负偏度的商品。**
 

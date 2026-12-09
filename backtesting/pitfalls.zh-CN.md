@@ -1,4 +1,4 @@
-<sub>[回测](README.zh-CN.md) · [English](pitfalls.md)</sub>
+<sub>[回测](README.zh-CN.md) · [English](pitfalls.en.md)</sub>
 
 # ⚠️ 回测的 12 个陷阱
 

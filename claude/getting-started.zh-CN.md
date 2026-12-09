@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.zh-CN.md) · [English](getting-started.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](getting-started.en.md)</sub>
 
 # 🚀 用 Claude 做交易：入门
 

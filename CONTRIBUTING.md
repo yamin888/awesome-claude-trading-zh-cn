@@ -1,44 +1,42 @@
-# 🙌 Contributing
+# 🙌 贡献指南
 
-> [English](CONTRIBUTING.md) · [简体中文](CONTRIBUTING.zh-CN.md)
+感谢你帮忙把这里打造成用 Claude 学交易的最好的免费去处。
 
-Thanks for helping make this the best free place to learn trading with Claude.
+## 帮忙的方式
 
-## Ways to help
+- **修正错误。** 公式错了、链接坏了、工具过时了？提个 PR 或 issue。
+- **新增策略页。** 必须引用真实、已发表的来源（论文、书籍或知名从业者的文章）。
+- **在 `code/strategies/` 里加一个可运行的例子**，使用 `qtlib.py`（必须能用 `--synthetic` 运行）。
+- **推荐资源**（库、数据集、课程），用[issue 模板](.github/ISSUE_TEMPLATE/suggest-a-resource.md)。
+- **改进提示词。** 更棒的 Ask Claude 提示词非常欢迎。
 
-- **Fix a mistake.** Wrong formula, broken link, outdated tool? Open a PR or an issue.
-- **Add a strategy page.** Must cite a real, published source (paper, book or well-known practitioner write-up).
-- **Add a runnable example** in `code/strategies/` using `qtlib.py` (must run with `--synthetic`).
-- **Suggest a resource** (library, dataset, course) with the [issue template](.github/ISSUE_TEMPLATE/suggest-a-resource.md).
-- **Improve a prompt.** Better Ask Claude prompts are very welcome.
+## 内容规则
 
-## Rules for content
+1. **用你自己的话。** 不要粘贴论文、书籍、博客或其他清单的原文。总结并给出链接。
+2. **为每个策略引用来源**：作者、年份、标题、期刊。
+3. **诚实表述。** 每个策略页都要有「它是如何失效的」一节。
+4. **不放联盟/推荐链接**，不做付费推广，不写「保证收益」。
+5. **大白话。** 写给聪明的初学者；术语要定义或链接到[术语表](glossary.zh-CN.md)。
 
-1. **Your own words.** Don't paste text from papers, books, blogs or other lists. Summarise and link.
-2. **Cite sources** for every strategy: authors, year, title, journal.
-3. **Honest framing.** Every strategy page needs a “How it fails” section.
-4. **No affiliate or referral links**, no paid promotion, no “guaranteed returns”.
-5. **Plain English.** Write for a smart beginner; define jargon or link the [glossary](glossary.md).
+## 代码规则
 
-## Rules for code
+- 信号只用过去的数据；交易在下一根 K 线执行；每笔交易都计费。
+- 必须能用 `--synthetic` 离线运行；必须使用共享的 `qtlib.py` 辅助函数。
+- 除非有充分理由，依赖保持在 `code/requirements.txt` 之内。
 
-- Signals use past data only; trades execute next bar; costs on every trade.
-- Must run offline with `--synthetic`; must use the shared `qtlib.py` helpers.
-- Keep dependencies to `code/requirements.txt` unless there's a strong reason.
+## 用 Claude 来贡献
 
-## Using Claude to contribute
+在 Claude Code 里打开仓库，试试：*「读 CONTRIBUTING.md 和 strategies/equities/pairs-trading.md，然后按相同结构为 [策略] 起草一份新的策略页，引用原始论文。」* 提 PR 前务必自己核对事实和引用。
 
-Open the repo in Claude Code and try: *“Read CONTRIBUTING.md and strategies/equities/pairs-trading.md, then draft a new strategy page for [strategy] following the same structure, citing the original paper.”* Always check facts and citations yourself before opening a PR.
+## 致谢
 
-## Credit
-
-Contributors are thanked in release notes and on 𝕏 by [@RitOnchain](https://x.com/RitOnchain).
+贡献者会在发布说明里和 𝕏 上被 [@RitOnchain](https://x.com/RitOnchain) 感谢。
 
 ---
 
 <div align="center">
 
-**[🗺️ Learning map](learning-map/README.md)** · **[🏠 Home](README.md)** · **[📈 Strategies](strategies/README.md)** · **[🤖 Claude for trading](claude/README.md)**
+**[🗺️ 学习地图](learning-map/README.zh-CN.md)** · **[🏠 首页](README.zh-CN.md)** · **[📈 策略](strategies/README.zh-CN.md)** · **[🤖 Claude 交易](claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

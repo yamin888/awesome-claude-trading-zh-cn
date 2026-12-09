@@ -1,4 +1,4 @@
-<sub>[风险管理](README.zh-CN.md) · [English](drawdowns-and-crashes.md)</sub>
+<sub>[风险管理](README.zh-CN.md) · [English](drawdowns-and-crashes.en.md)</sub>
 
 # 📉 回撤与崩盘
 

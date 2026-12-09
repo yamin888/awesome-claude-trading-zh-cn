@@ -1,4 +1,4 @@
-<sub>[链上量化](README.zh-CN.md) · [English](onchain-data.md)</sub>
+<sub>[链上量化](README.zh-CN.md) · [English](onchain-data.en.md)</sub>
 
 # 🔎 链上数据
 

@@ -2,7 +2,7 @@
 
 # 质量 / 毛利润率
 
-> [English](quality-profitability.md) · [简体中文](quality-profitability.zh-CN.md)
+> [English](quality-profitability.en.md) &nbsp;·&nbsp; [简体中文](quality-profitability.md)
 
 > **盈利能力强、稳定、财务保守的公司表现更好。**
 

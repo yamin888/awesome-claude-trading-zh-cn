@@ -22,13 +22,13 @@
 [![Learn the maths](https://img.shields.io/badge/Learn_the_maths-hft.md-1f7a5a?style=for-the-badge)](https://hft.md)
 [![Claude Code tools](https://img.shields.io/badge/Claude_Code_tools-quants.md-2b4c7e?style=for-the-badge)](https://quants.md)
 
-**[🗺️ Learning map](learning-map/README.md)** &nbsp;·&nbsp;
-**[📈 Strategies](strategies/README.md)** &nbsp;·&nbsp;
-**[🧪 Code](code/README.md)** &nbsp;·&nbsp;
-**[🤖 Claude](claude/README.md)** &nbsp;·&nbsp;
-**[🧯 Backtesting](backtesting/README.md)** &nbsp;·&nbsp;
-**[🪙 On-chain](onchain/README.md)** &nbsp;·&nbsp;
-**[🎯 Interviews](interview-prep/README.md)**
+**[🗺️ Learning map](learning-map/README.en.md)** &nbsp;·&nbsp;
+**[📈 Strategies](strategies/README.en.md)** &nbsp;·&nbsp;
+**[🧪 Code](code/README.en.md)** &nbsp;·&nbsp;
+**[🤖 Claude](claude/README.en.md)** &nbsp;·&nbsp;
+**[🧯 Backtesting](backtesting/README.en.md)** &nbsp;·&nbsp;
+**[🪙 On-chain](onchain/README.en.md)** &nbsp;·&nbsp;
+**[🎯 Interviews](interview-prep/README.en.md)**
 
 <sub>⭐ If this helps you, star the repo so others can find it, and follow <a href="https://x.com/RitOnchain">@RitOnchain</a> for a new free resource almost every day.</sub>
 
@@ -59,12 +59,12 @@ A free, open-source **course + toolkit** that takes you from “what is a Sharpe
 
 | I am… | Start with | Then |
 |---|---|---|
-| 🌱 **Total beginner** | [Learning map → Stage 0](learning-map/README.md#stage-0--orientation-day-1) | [30-day plan](learning-map/30-day-plan.md) |
-| 🧑‍💻 **A coder new to markets** | [Foundations](foundations/README.md) | [Run your first backtest](code/README.md) |
-| 📊 **A trader new to quant** | [Strategy library](strategies/README.md) | [Backtesting pitfalls](backtesting/pitfalls.md) |
-| 🤖 **Here for Claude + trading** | [Claude for trading](claude/README.md) | [Claude Code setup](claude/getting-started.md) |
-| 🎯 **Preparing for quant interviews** | [Interview prep](interview-prep/README.md) | [hft.md question bank](https://hft.md/questions/) |
-| 🪙 **Crypto / on-chain native** | [On-chain quant](onchain/README.md) | [Crypto strategies](strategies/crypto/README.md) |
+| 🌱 **Total beginner** | [Learning map → Stage 0](learning-map/README.md#stage-0--orientation-day-1) | [30-day plan](learning-map/30-day-plan.en.md) |
+| 🧑‍💻 **A coder new to markets** | [Foundations](foundations/README.en.md) | [Run your first backtest](code/README.en.md) |
+| 📊 **A trader new to quant** | [Strategy library](strategies/README.en.md) | [Backtesting pitfalls](backtesting/pitfalls.en.md) |
+| 🤖 **Here for Claude + trading** | [Claude for trading](claude/README.en.md) | [Claude Code setup](claude/getting-started.en.md) |
+| 🎯 **Preparing for quant interviews** | [Interview prep](interview-prep/README.en.md) | [hft.md question bank](https://hft.md/questions/) |
+| 🪙 **Crypto / on-chain native** | [On-chain quant](onchain/README.en.md) | [Crypto strategies](strategies/crypto/README.en.md) |
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20README.md%20and%20learning-map%2FREADME.md.%20Then%20run%20python%20code%2Fstrategies%2Ftime_series_momentum.py%20--synthetic%20and%20walk%20me%20through%20what%20the%20code%20does%20line%20by%20line%2C%20as%20my%20personal%20quant%20tutor.%20Keep%20explanations%20short%20and%20ask%20me%20a%20question%20after%20each%20step.&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -87,42 +87,42 @@ flowchart LR
     D -.-> J[🪙 On-chain quant]
 ```
 
-Full details, checkpoints and links: **[🗺️ learning-map/README.md](learning-map/README.md)**
+Full details, checkpoints and links: **[🗺️ learning-map/README.md](learning-map/README.en.md)**
 
 ---
 
 ## 📚 Everything in this repo
 
 ### 🗺️ Learn
-- [Learning map](learning-map/README.md): 7 stages, what to learn, where, and how to know you're done
-- [30-day plan](learning-map/30-day-plan.md): one focused hour a day
-- [Foundations](foundations/README.md): [probability](foundations/probability.md) · [statistics](foundations/statistics.md) · [time series](foundations/time-series.md) · [machine learning](foundations/machine-learning.md) · [options maths](foundations/options-math.md)
-- [Glossary](glossary.md): 90+ terms in plain English, each linked to its formula on hft.md
+- [Learning map](learning-map/README.en.md): 7 stages, what to learn, where, and how to know you're done
+- [30-day plan](learning-map/30-day-plan.en.md): one focused hour a day
+- [Foundations](foundations/README.en.md): [probability](foundations/probability.en.md) · [statistics](foundations/statistics.en.md) · [time series](foundations/time-series.en.md) · [machine learning](foundations/machine-learning.en.md) · [options maths](foundations/options-math.en.md)
+- [Glossary](glossary.en.md): 90+ terms in plain English, each linked to its formula on hft.md
 
-### 📈 Strategies ([full library](strategies/README.md))
+### 📈 Strategies ([full library](strategies/README.en.md))
 | | | |
 |---|---|---|
-| [📊 Equities](strategies/equities/README.md) (20) | [🌍 Multi-asset](strategies/multi-asset/README.md) (7) | [🛢️ Commodities](strategies/commodities/README.md) (3) |
-| [💱 Currencies](strategies/currencies/README.md) (4) | [🎢 Options & volatility](strategies/options-volatility/README.md) (3) | [🪙 Crypto](strategies/crypto/README.md) (3) |
-| [⚡ Microstructure & HFT](strategies/market-microstructure/README.md) (4) | [🧪 Runnable code](code/README.md) (13) | |
+| [📊 Equities](strategies/equities/README.en.md) (20) | [🌍 Multi-asset](strategies/multi-asset/README.en.md) (7) | [🛢️ Commodities](strategies/commodities/README.en.md) (3) |
+| [💱 Currencies](strategies/currencies/README.en.md) (4) | [🎢 Options & volatility](strategies/options-volatility/README.en.md) (3) | [🪙 Crypto](strategies/crypto/README.en.md) (3) |
+| [⚡ Microstructure & HFT](strategies/market-microstructure/README.en.md) (4) | [🧪 Runnable code](code/README.en.md) (13) | |
 
 ### 🧯 Don't fool yourself
-- [Backtesting](backtesting/README.md): [the 12 pitfalls](backtesting/pitfalls.md) · [metrics that matter](backtesting/metrics.md) · [pre-flight checklist](backtesting/checklist.md)
-- [Risk](risk/README.md): [position sizing](risk/position-sizing.md) · [Kelly criterion](risk/kelly.md) · [drawdowns & crashes](risk/drawdowns-and-crashes.md)
+- [Backtesting](backtesting/README.en.md): [the 12 pitfalls](backtesting/pitfalls.en.md) · [metrics that matter](backtesting/metrics.en.md) · [pre-flight checklist](backtesting/checklist.en.md)
+- [Risk](risk/README.en.md): [position sizing](risk/position-sizing.en.md) · [Kelly criterion](risk/kelly.en.md) · [drawdowns & crashes](risk/drawdowns-and-crashes.en.md)
 
 ### 🤖 Claude for trading
-- [Overview](claude/README.md) · [Getting started with Claude Code](claude/getting-started.md) · [100 copy-paste prompts](claude/prompts.md)
-- [Research workflows](claude/workflows.md): idea → spec → backtest → walk-forward → paper → live
-- [MCP servers, skills & agents](claude/mcp-skills-agents.md) · [Safety guardrails](claude/guardrails.md) · [CLAUDE.md template](claude/templates/CLAUDE.md)
+- [Overview](claude/README.en.md) · [Getting started with Claude Code](claude/getting-started.en.md) · [100 copy-paste prompts](claude/prompts.en.md)
+- [Research workflows](claude/workflows.en.md): idea → spec → backtest → walk-forward → paper → live
+- [MCP servers, skills & agents](claude/mcp-skills-agents.en.md) · [Safety guardrails](claude/guardrails.en.md) · [CLAUDE.md template](claude/templates/CLAUDE.en.md)
 - Built-in slash commands when you open this repo in Claude Code: `/learn` `/explain` `/backtest` `/quiz` `/critique`
 
 ### 🪙 On-chain & crypto
-- [On-chain quant overview](onchain/README.md) · [DeFi & AMMs](onchain/defi-and-amms.md) · [On-chain data](onchain/onchain-data.md) · [Prediction markets](onchain/prediction-markets.md)
+- [On-chain quant overview](onchain/README.en.md) · [DeFi & AMMs](onchain/defi-and-amms.en.md) · [On-chain data](onchain/onchain-data.en.md) · [Prediction markets](onchain/prediction-markets.en.md)
 
 ### 🧰 Tools & resources
-- [Open-source libraries](tools/README.md) · [Data sources](tools/data-sources.md) · [Brokers & APIs](tools/brokers-and-apis.md) · [Free alternatives to paid terminals](tools/free-alternatives.md)
-- [Books](learn/books.md) · [Courses & videos](learn/courses-and-videos.md) · [Blogs, newsletters & podcasts](learn/blogs-and-podcasts.md)
-- [🎯 Quant interview prep](interview-prep/README.md)
+- [Open-source libraries](tools/README.en.md) · [Data sources](tools/data-sources.en.md) · [Brokers & APIs](tools/brokers-and-apis.en.md) · [Free alternatives to paid terminals](tools/free-alternatives.en.md)
+- [Books](learn/books.en.md) · [Courses & videos](learn/courses-and-videos.en.md) · [Blogs, newsletters & podcasts](learn/blogs-and-podcasts.en.md)
+- [🎯 Quant interview prep](interview-prep/README.en.md)
 
 ---
 
@@ -142,7 +142,7 @@ Full details, checkpoints and links: **[🗺️ learning-map/README.md](learning
 
 ## 🙌 Contribute
 
-Found a great paper, tool or mistake? See [CONTRIBUTING.md](CONTRIBUTING.md). PRs that add a strategy page, fix a fact or add a runnable example are very welcome.
+Found a great paper, tool or mistake? See [CONTRIBUTING.md](CONTRIBUTING.en.md). PRs that add a strategy page, fix a fact or add a runnable example are very welcome.
 
 ## ⭐ Support
 
@@ -150,7 +150,7 @@ If this helped you, **star the repo** (it helps others find it) and **[follow @R
 
 ## ⚖️ License & disclaimer
 
-Code: MIT. Written content: CC BY 4.0. Share it, remix it, just credit **@RitOnchain** with a link back. See [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md). **Nothing here is financial advice.** Trading involves risk of loss; paper-trade first.
+Code: MIT. Written content: CC BY 4.0. Share it, remix it, just credit **@RitOnchain** with a link back. See [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.en.md). **Nothing here is financial advice.** Trading involves risk of loss; paper-trade first.
 
 <sub>Unofficial community project. Not affiliated with or endorsed by Anthropic. Claude and the Claude logo are trademarks of Anthropic, PBC.</sub>
 
@@ -158,7 +158,7 @@ Code: MIT. Written content: CC BY 4.0. Share it, remix it, just credit **@RitOnc
 
 <div align="center">
 
-**[🗺️ Learning map](learning-map/README.md)** · **[🏠 Home](README.md)** · **[📈 Strategies](strategies/README.md)** · **[🤖 Claude for trading](claude/README.md)**
+**[🗺️ Learning map](learning-map/README.en.md)** · **[🏠 Home](README.en.md)** · **[📈 Strategies](strategies/README.en.md)** · **[🤖 Claude for trading](claude/README.en.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

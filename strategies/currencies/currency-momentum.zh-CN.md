@@ -2,7 +2,7 @@
 
 # 货币动量
 
-> [English](currency-momentum.md) · [简体中文](currency-momentum.zh-CN.md)
+> [English](currency-momentum.en.md) &nbsp;·&nbsp; [简体中文](currency-momentum.md)
 
 > **一直在升值的货币往往会继续升值。**
 

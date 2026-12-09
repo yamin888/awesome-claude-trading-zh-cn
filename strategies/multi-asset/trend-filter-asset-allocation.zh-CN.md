@@ -2,7 +2,7 @@
 
 # 趋势过滤资产配置（10 月均线）
 
-> [English](trend-filter-asset-allocation.md) · [简体中文](trend-filter-asset-allocation.zh-CN.md)
+> [English](trend-filter-asset-allocation.en.md) &nbsp;·&nbsp; [简体中文](trend-filter-asset-allocation.md)
 
 > **每个资产类别只有在它高于 10 个月均线时才持有。**
 

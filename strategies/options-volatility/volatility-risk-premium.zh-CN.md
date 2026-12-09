@@ -2,7 +2,7 @@
 
 # 波动率风险溢价（卖看跌）
 
-> [English](volatility-risk-premium.md) · [简体中文](volatility-risk-premium.zh-CN.md)
+> [English](volatility-risk-premium.en.md) &nbsp;·&nbsp; [简体中文](volatility-risk-premium.md)
 
 > **期权的定价通常比实际发生的波动更大；卖方赚取这个差价。**
 

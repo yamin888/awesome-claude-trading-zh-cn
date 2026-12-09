@@ -2,7 +2,7 @@
 
 # 押注对赌 beta（BAB）
 
-> [English](betting-against-beta.md) · [简体中文](betting-against-beta.zh-CN.md)
+> [English](betting-against-beta.en.md) &nbsp;·&nbsp; [简体中文](betting-against-beta.md)
 
 > **给低 beta 股票加杠杆，做空高 beta 股票。**
 

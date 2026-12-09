@@ -2,7 +2,7 @@
 
 # 商品动量
 
-> [English](commodity-momentum.md) · [简体中文](commodity-momentum.zh-CN.md)
+> [English](commodity-momentum.en.md) &nbsp;·&nbsp; [简体中文](commodity-momentum.md)
 
 > **一直在上涨的商品往往会继续涨上一阵子。**
 

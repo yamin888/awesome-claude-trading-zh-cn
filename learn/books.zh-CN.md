@@ -1,4 +1,4 @@
-<sub>[学习资源](README.zh-CN.md) · [English](books.md)</sub>
+<sub>[学习资源](README.zh-CN.md) · [English](books.en.md)</sub>
 
 # 📖 书单：一条阅读路径
 

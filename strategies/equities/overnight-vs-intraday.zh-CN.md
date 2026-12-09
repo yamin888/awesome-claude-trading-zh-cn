@@ -2,7 +2,7 @@
 
 # 隔夜 vs 日内收益
 
-> [English](overnight-vs-intraday.md) · [简体中文](overnight-vs-intraday.zh-CN.md)
+> [English](overnight-vs-intraday.en.md) &nbsp;·&nbsp; [简体中文](overnight-vs-intraday.md)
 
 > **股票的收益到底来自一天中的哪个时段？**
 

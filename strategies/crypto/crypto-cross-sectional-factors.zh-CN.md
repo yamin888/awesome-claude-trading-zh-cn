@@ -2,7 +2,7 @@
 
 # 加密因子（规模、动量）
 
-> [English](crypto-cross-sectional-factors.md) · [简体中文](crypto-cross-sectional-factors.zh-CN.md)
+> [English](crypto-cross-sectional-factors.en.md) &nbsp;·&nbsp; [简体中文](crypto-cross-sectional-factors.md)
 
 > **在加密的横截面上，小币和最近的赢家赚到了溢价。**
 

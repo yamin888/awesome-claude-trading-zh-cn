@@ -1,4 +1,4 @@
-<sub>[风险管理](README.zh-CN.md) · [English](position-sizing.md)</sub>
+<sub>[风险管理](README.zh-CN.md) · [English](position-sizing.en.md)</sub>
 
 # 📐 仓位管理
 

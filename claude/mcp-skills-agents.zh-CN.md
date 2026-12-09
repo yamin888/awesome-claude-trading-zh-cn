@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.zh-CN.md) · [English](mcp-skills-agents.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](mcp-skills-agents.en.md)</sub>
 
 # 🧩 用于交易的 MCP 服务器、技能与代理
 

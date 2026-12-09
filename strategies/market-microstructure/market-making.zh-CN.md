@@ -2,7 +2,7 @@
 
 # 做市（Avellaneda–Stoikov）
 
-> [English](market-making.md) · [简体中文](market-making.zh-CN.md)
+> [English](market-making.en.md) &nbsp;·&nbsp; [简体中文](market-making.md)
 
 > **两边都报价，赚价差，管理好库存。**
 

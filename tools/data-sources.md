@@ -1,82 +1,80 @@
-<sub>[Tools](README.md)</sub>
+<sub>[工具](README.zh-CN.md) · [English](data-sources.en.md)</sub>
 
-# 📡 Data sources
+# 📡 数据源
 
-> [English](data-sources.md) · [简体中文](data-sources.zh-CN.md)
+好的研究始于你了解的数据。免费数据用来学习足够；在相信一个结果之前，先弄清它的局限。
 
-Good research starts with data you understand. Free data is fine for learning; know its limits before trusting a result.
+## 股票与 ETF
 
-## Stocks & ETFs
-
-| Source | Cost | Notes |
+| 来源 | 成本 | 备注 |
 |---|---|---|
-| Yahoo Finance via [yfinance](https://github.com/ranaroussi/yfinance) | Free | Daily adjusted prices, decent history; unofficial, occasional gaps; **current** tickers only (survivorship bias) |
-| [Alpha Vantage](https://quants.md/mcps/alpha-vantage-mcp/) | Free key / paid | Prices, fundamentals, options with Greeks, indicators; has an official MCP for Claude |
-| [Massive (formerly Polygon)](https://quants.md/mcps/mcp-massive/) | Free tier / paid | Stocks, options, FX, crypto, news; official MCP |
-| [Financial Datasets](https://quants.md/mcps/financial-datasets-mcp-server/) | Paid | Prices, statements and filings shaped for AI agents |
-| [SEC EDGAR](https://www.sec.gov/edgar/search/) | Free | Official US filings; use [edgartools](https://github.com/dgunning/edgartools) or the [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) |
-| Broker APIs (Alpaca, IBKR, Zerodha…) | With account | Often the best free real-time data, see [brokers & APIs](brokers-and-apis.md) |
-| [Indian markets on quants.md](https://quants.md/brokers/zerodha/) | Free / account | NSE/BSE via Kite MCP and community servers |
+| Yahoo Finance，经 [yfinance](https://github.com/ranaroussi/yfinance) | 免费 | 复权日线，历史还行；非官方，偶有缺口；只有**当前**代码（幸存者偏差） |
+| [Alpha Vantage](https://quants.md/mcps/alpha-vantage-mcp/) | 免费密钥 / 付费 | 价格、基本面、含希腊字母的期权、指标；有供 Claude 用的官方 MCP |
+| [Massive（原 Polygon）](https://quants.md/mcps/mcp-massive/) | 免费档 / 付费 | 股票、期权、外汇、加密、新闻；官方 MCP |
+| [Financial Datasets](https://quants.md/mcps/financial-datasets-mcp-server/) | 付费 | 为 AI 代理整理好的价格、财报与申报文件 |
+| [SEC EDGAR](https://www.sec.gov/edgar/search/) | 免费 | 美国官方申报文件；用 [edgartools](https://github.com/dgunning/edgartools) 或 [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) |
+| 券商 API（Alpaca、IBKR、Zerodha…） | 需账户 | 往往是最好的免费实时数据，见[券商与 API](brokers-and-apis.zh-CN.md) |
+| [quants.md 上的印度市场](https://quants.md/brokers/zerodha/) | 免费 / 账户 | 经 Kite MCP 和社区服务器访问 NSE/BSE |
 
-## Factors & academic data
+## 因子与学术数据
 
-| Source | Notes |
+| 来源 | 备注 |
 |---|---|
-| [Ken French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) | Free factor returns (market, size, value, momentum, profitability, investment) back to 1926. Essential for checking “is my alpha just a factor?” |
-| [AQR datasets](https://www.aqr.com/Insights/Datasets) | Free factor and strategy return series (value, momentum, quality, BAB, time-series momentum) |
-| [Open Source Asset Pricing](https://www.openassetpricing.com/) | Free replications of 200+ published stock-return predictors |
+| [Ken French 数据库](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) | 免费因子收益（市场、规模、价值、动量、盈利、投资），可回溯到 1926 年。核查「我的 alpha 是不是只是个因子？」的必备 |
+| [AQR 数据集](https://www.aqr.com/Insights/Datasets) | 免费因子与策略收益序列（价值、动量、质量、BAB、时间序列动量） |
+| [Open Source Asset Pricing](https://www.openassetpricing.com/) | 200+ 已发表股票收益预测因子的免费复现 |
 
-## Macro
+## 宏观
 
-| Source | Notes |
+| 来源 | 备注 |
 |---|---|
-| [FRED](https://fred.stlouisfed.org/) | 800k+ US and global macro series; there's a [FRED MCP](https://quants.md/mcps/fred-mcp-server/) for Claude. Beware revisions: use ALFRED vintages for point-in-time |
-| [World Bank](https://data.worldbank.org/), [IMF](https://data.imf.org/), [OECD](https://data.oecd.org/) | Cross-country macro |
+| [FRED](https://fred.stlouisfed.org/) | 80 万+ 美国和全球宏观序列；有供 Claude 用的 [FRED MCP](https://quants.md/mcps/fred-mcp-server/)。当心修订：时点数据用 ALFRED vintages |
+| [世界银行](https://data.worldbank.org/)、[IMF](https://data.imf.org/)、[OECD](https://data.oecd.org/) | 跨国宏观 |
 
-## Futures, FX & options
+## 期货、外汇与期权
 
-| Source | Notes |
+| 来源 | 备注 |
 |---|---|
-| Broker APIs (IBKR) | Futures and options data with an account |
-| [CBOE](https://www.cboe.com/) | VIX and index-option data, some free |
-| [QuantConnect](https://quants.md/brokers/quantconnect/) | Large multi-asset dataset inside its platform; official MCP |
+| 券商 API（IBKR） | 需账户的期货与期权数据 |
+| [CBOE](https://www.cboe.com/) | VIX 和指数期权数据，部分免费 |
+| [QuantConnect](https://quants.md/brokers/quantconnect/) | 其平台内的大型多资产数据集；官方 MCP |
 
-## Crypto & on-chain
+## 加密与链上
 
-| Source | Notes |
+| 来源 | 备注 |
 |---|---|
-| Exchange APIs via [CCXT](https://github.com/ccxt/ccxt) | Free OHLCV, order books, funding rates from 100+ exchanges |
-| [CoinGecko](https://quants.md/mcps/coingecko-mcp/) | Free, keyless market data; hosted MCP |
-| [DexPaprika](https://quants.md/mcps/dexpaprika-mcp/) | DEX pools and trades across 30+ chains, no key |
-| [DefiLlama](https://defillama.com/) | TVL, yields, fees, stablecoins; [skills for Claude](https://quants.md/skills/defillama-skills/) |
-| [Bitquery](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics |
-| [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid & Lighter order books, trades, funding |
+| 经 [CCXT](https://github.com/ccxt/ccxt) 的交易所 API | 100+ 交易所的免费 OHLCV、订单簿、资金费率 |
+| [CoinGecko](https://quants.md/mcps/coingecko-mcp/) | 免费、免密钥的市场数据；托管 MCP |
+| [DexPaprika](https://quants.md/mcps/dexpaprika-mcp/) | 30+ 条链的 DEX 资金池与交易，无需密钥 |
+| [DefiLlama](https://defillama.com/) | TVL、收益率、手续费、稳定币；[Claude 技能](https://quants.md/skills/defillama-skills/) |
+| [Bitquery](https://quants.md/mcps/bitquery-mcp/) | 链上交易分析 |
+| [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | 历史 Hyperliquid 与 Lighter 订单簿、交易、资金费率 |
 
-See [on-chain data](../onchain/onchain-data.md) for what's worth measuring.
+见[链上数据](../onchain/onchain-data.zh-CN.md)了解什么值得衡量。
 
-## Who's trading what (public filings)
+## 谁在交易什么（公开申报）
 
-13F holdings, insider trades, congressional trades, short interest and whale wallets: hft.md lists **[58 free trackers](https://hft.md/insider/)**, and the **[Jane Street live terminal](https://hft.md/js-live/)** shows what Jane Street reports holding.
+13F 持仓、内部人交易、国会交易、做空量、巨鲸钱包：hft.md 列出 **[58 个免费追踪器](https://hft.md/insider/)**，而 **[Jane Street 实时终端](https://hft.md/js-live/)** 展示 Jane Street 报告的持仓。
 
-## Data hygiene checklist
+## 数据卫生检查清单
 
-- [ ] Adjusted for splits/dividends (or you adjust yourself)
-- [ ] Dead/delisted assets included, or survivorship bias acknowledged
-- [ ] Timestamps and time zones aligned
-- [ ] Point-in-time: fundamentals/macro as known **then**, not as revised later
-- [ ] Spot-checked: plot it, look for spikes and flat lines
+- [ ] 已针对拆股/分红复权（或你自己处理）
+- [ ] 包含已死亡/退市资产，或已承认幸存者偏差
+- [ ] 时间戳与时区已对齐
+- [ ] 时点数据：基本面/宏观是**当时**已知的，不是后来修订的
+- [ ] 抽查过：画出来，找尖峰和直线
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20want%20to%20build%20a%20clean%20daily%20dataset%20for%20backtesting%20US%20equity%20strategies%20on%20a%20zero%20budget.%20Walk%20me%20through%20the%20best%20free%20sources%2C%20how%20to%20handle%20survivorship%20bias%2C%20splits%2C%20dividends%20and%20delistings%2C%20how%20to%20store%20it%20%28parquet%20%2B%20DuckDB%29%2C%20and%20give%20me%20Python%20to%20download%2C%20validate%20and%20cache%20it.)
 
 > [!TIP]
-> **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  
-> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · maths in 3D at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**
+> **喜欢这个？** 我几乎每天在 𝕏 上分享一份免费的量化 / Claude 交易资源。  
+> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 版数学在 **[hft.md](https://hft.md)** · Claude Code 工具在 **[quants.md](https://quants.md)**
 
 ---
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

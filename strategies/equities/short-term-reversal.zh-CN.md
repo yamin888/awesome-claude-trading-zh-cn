@@ -2,7 +2,7 @@
 
 # 短期反转
 
-> [English](short-term-reversal.md) · [简体中文](short-term-reversal.zh-CN.md)
+> [English](short-term-reversal.en.md) &nbsp;·&nbsp; [简体中文](short-term-reversal.md)
 
 > **上周的输家反弹，上周的赢家回吐。**
 

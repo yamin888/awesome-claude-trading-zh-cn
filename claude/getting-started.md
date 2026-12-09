@@ -1,28 +1,28 @@
-<sub>[Claude for trading](README.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](getting-started.en.md)</sub>
 
-# 🚀 Getting started with Claude for trading
+# 🚀 用 Claude 做交易：入门
 
-## Claude vs Claude Code
+## Claude 与 Claude Code
 
-| | **Claude** (claude.ai, desktop, mobile) | **Claude Code** (terminal, desktop, web) |
+| | **Claude**（claude.ai、桌面、移动端） | **Claude Code**（终端、桌面、网页） |
 |---|---|---|
-| Best for | Learning, explaining, planning, quick analysis | Building and running code in a project |
-| Reads your files | Uploads you attach | Your whole repo |
-| Runs code | In its sandbox for analysis | On your machine / cloud environment, with your permission |
-| Connects to tools | Connectors | MCP servers, skills, hooks, subagents, slash commands |
-| In this repo | **Ask Claude** buttons | **Open in Claude Code** buttons + `/learn` `/explain` `/backtest` `/quiz` `/critique` |
+| 最适合 | 学习、讲解、规划、快速分析 | 在项目里编写和运行代码 |
+| 读取你的文件 | 你上传的附件 | 你的整个仓库 |
+| 运行代码 | 在其沙箱中做分析 | 在你的机器/云环境上，经你许可 |
+| 连接工具 | Connectors | MCP 服务器、技能、钩子、子代理、斜杠命令 |
+| 在本仓库中 | **Ask Claude** 按钮 | **Open in Claude Code** 按钮 + `/learn` `/explain` `/backtest` `/quiz` `/critique` |
 
-## Step 1: Learn with Claude (2 minutes)
+## 第 1 步：用 Claude 学习（2 分钟）
 
-Click any **Ask Claude** button in this repo. It opens a new chat with the prompt filled in. Read it, edit it to your situation, send.
+点击本仓库中任意 **Ask Claude** 按钮。它会打开一个新聊天并预填好提示词。读一读，按你的情况修改，然后发送。
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=You%20are%20my%20quant%20trading%20tutor.%20Before%20teaching%20anything%2C%20ask%20me%203%20questions%20one%20at%20a%20time%20about%20my%20background.%20Then%20explain%20what%20systematic%20trading%20is%20using%20an%20example%20from%20the%20market%20I%20care%20most%20about%2C%20and%20end%20with%20a%205-question%20quiz.)
 
-## Step 2: Install Claude Code
+## 第 2 步：安装 Claude Code
 
-Follow the official guide at **[the Claude Code docs](https://code.claude.com/docs)** (installation, requirements and authentication change over time, so always use the official page). You can also use Claude Code on the web and in the Claude desktop app.
+按照 **[Claude Code 官方文档](https://code.claude.com/docs)** 操作（安装、要求和认证方式会随时间变化，务必以官方页面为准）。你也可以在网页和 Claude 桌面应用中使用 Claude Code。
 
-## Step 3: Open this repo
+## 第 3 步：打开本仓库
 
 ```bash
 git clone https://github.com/RitOnchain/awesome-claude-trading
@@ -31,41 +31,41 @@ pip install -r code/requirements.txt
 claude
 ```
 
-Then type `/learn`. Claude reads [CLAUDE.md](../CLAUDE.md), which tells it to act as your tutor and follow the honest-backtesting rules.
+然后输入 `/learn`。Claude 会读取 [CLAUDE.md](../CLAUDE.zh-CN.md)，其中要求它充当你的导师并遵守诚实回测规则。
 
-Or skip the setup and use the cloud:
+或者跳过安装、直接用云端：
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20CLAUDE.md%2C%20README.md%20and%20learning-map%2FREADME.md.%20Act%20as%20my%20tutor%20and%20run%20the%20%2Flearn%20flow%3A%20ask%20my%20level%20one%20question%20at%20a%20time%2C%20then%20start%20Stage%201%20with%20me.&repo=RitOnchain%2Fawesome-claude-trading)
 
-## Step 4: Start your own research project
+## 第 4 步：开启你自己的研究项目
 
-1. Create a new folder for your strategy research.
-2. Copy the **[CLAUDE.md template](templates/CLAUDE.md)** into it. It sets research rules Claude will follow (no look-ahead, costs, hold-out, paper-only).
-3. Copy `code/qtlib.py` in, or let Claude build your own engine.
-4. Add guardrails **before** any broker connection: [guardrails](guardrails.md).
-5. Add data tools: [MCP servers, skills & agents](mcp-skills-agents.md).
+1. 为你的策略研究新建一个文件夹。
+2. 把 **[CLAUDE.md 模板](templates/CLAUDE.zh-CN.md)** 复制进去。它设定了 Claude 要遵守的研究规则（无前视、计入成本、留出集、只做模拟盘）。
+3. 复制 `code/qtlib.py` 进去，或让 Claude 构建你自己的引擎。
+4. 在连接任何券商**之前**加上护栏：[guardrails](guardrails.zh-CN.md)。
+5. 加入数据工具：[MCP 服务器、技能与代理](mcp-skills-agents.zh-CN.md)。
 
-## Step 5: Use the workflows
+## 第 5 步：使用工作流
 
-Follow the [research workflows](workflows.md): idea → spec → backtest → walk-forward → skeptic review → paper.
+遵循[研究工作流](workflows.zh-CN.md)：想法 → 规格 → 回测 → walk-forward → 怀疑者审查 → 模拟盘。
 
-## Tips that make a big difference
+## 效果显著的技巧
 
-- **Ask for the plan first.** “Before coding, write the plan and wait for my OK.”
-- **Make it test itself.** “Run the script and show me the output”, not “write a script”.
-- **Ask it to disagree.** “What's the strongest argument this strategy doesn't work?”
-- **Keep a spec file.** Claude does better when the rules live in a file it can re-read.
-- **Never paste secrets.** Use environment variables / `.env` files, and the [api-key-leak-guard hook](https://quants.md/hooks/api-key-leak-guard/).
+- **先要计划。** 「写代码前，先写出计划并等我确认。」
+- **让它自我测试。** 「运行脚本并给我看输出」，而不是「写个脚本」。
+- **让它提出反驳。** 「这个策略不奏效的最有力理由是什么？」
+- **维护一份规格文件。** 规则写在文件里、能被反复读取时，Claude 表现更好。
+- **绝不粘贴密钥。** 使用环境变量 / `.env` 文件，以及 [api-key-leak-guard 钩子](https://quants.md/hooks/api-key-leak-guard/)。
 
 > [!TIP]
-> **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  
-> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · maths in 3D at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**
+> **喜欢这个？** 我几乎每天在 𝕏 上分享一份免费的量化 / Claude 交易资源。  
+> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 版数学在 **[hft.md](https://hft.md)** · Claude Code 工具在 **[quants.md](https://quants.md)**
 
 ---
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

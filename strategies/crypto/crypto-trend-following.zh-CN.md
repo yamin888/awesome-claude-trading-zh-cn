@@ -2,7 +2,7 @@
 
 # 加密趋势跟随
 
-> [English](crypto-trend-following.md) · [简体中文](crypto-trend-following.zh-CN.md)
+> [English](crypto-trend-following.en.md) &nbsp;·&nbsp; [简体中文](crypto-trend-following.md)
 
 > **比特币和以太坊有趋势时就跟随，没趋势时就躲开。**
 

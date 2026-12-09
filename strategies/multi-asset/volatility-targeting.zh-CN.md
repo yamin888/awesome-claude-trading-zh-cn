@@ -2,7 +2,7 @@
 
 # 波动率管理组合
 
-> [English](volatility-targeting.md) · [简体中文](volatility-targeting.zh-CN.md)
+> [English](volatility-targeting.en.md) &nbsp;·&nbsp; [简体中文](volatility-targeting.md)
 
 > **市场疯狂时少冒风险，平静时多冒风险。**
 

@@ -2,7 +2,7 @@
 
 # 财报公告溢价
 
-> [English](earnings-announcement-premium.md) · [简体中文](earnings-announcement-premium.zh-CN.md)
+> [English](earnings-announcement-premium.en.md) &nbsp;·&nbsp; [简体中文](earnings-announcement-premium.md)
 
 > **股票在公布财报的那几周收益异常地高。**
 

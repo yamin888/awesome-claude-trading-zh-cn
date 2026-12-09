@@ -1,4 +1,4 @@
-<sub>[风险管理](README.zh-CN.md) · [English](kelly.md)</sub>
+<sub>[风险管理](README.zh-CN.md) · [English](kelly.en.md)</sub>
 
 # 🎯 凯利公式
 

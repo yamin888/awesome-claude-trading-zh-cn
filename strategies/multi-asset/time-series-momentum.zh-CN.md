@@ -2,7 +2,7 @@
 
 # 时间序列动量（趋势跟随）
 
-> [English](time-series-momentum.md) · [简体中文](time-series-momentum.zh-CN.md)
+> [English](time-series-momentum.en.md) &nbsp;·&nbsp; [简体中文](time-series-momentum.md)
 
 > **每个市场单独看：涨就做多，跌就做空。**
 

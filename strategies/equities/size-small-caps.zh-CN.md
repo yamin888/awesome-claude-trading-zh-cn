@@ -2,7 +2,7 @@
 
 # 规模（小盘股溢价）
 
-> [English](size-small-caps.md) · [简体中文](size-small-caps.zh-CN.md)
+> [English](size-small-caps.en.md) &nbsp;·&nbsp; [简体中文](size-small-caps.md)
 
 > **小公司历史上赚得更多，但有条件。**
 

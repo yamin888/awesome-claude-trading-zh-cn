@@ -2,7 +2,7 @@
 
 # PCA 统计套利
 
-> [English](pca-statistical-arbitrage.md) · [简体中文](pca-statistical-arbitrage.zh-CN.md)
+> [English](pca-statistical-arbitrage.en.md) &nbsp;·&nbsp; [简体中文](pca-statistical-arbitrage.md)
 
 > **对冲掉市场隐藏的因子，交易剩下的部分。**
 

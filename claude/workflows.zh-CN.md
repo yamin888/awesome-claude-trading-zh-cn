@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.zh-CN.md) · [English](workflows.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](workflows.en.md)</sub>
 
 # 🔁 用 Claude 做研究的工作流
 

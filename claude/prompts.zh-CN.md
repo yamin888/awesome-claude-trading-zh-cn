@@ -2,7 +2,7 @@
 
 # 💬 100 条 Claude 交易提示词（可直接复制）
 
-> [English](prompts.md) · [简体中文](prompts.zh-CN.md)
+> [English](prompts.en.md) &nbsp;·&nbsp; [简体中文](prompts.md)
 
 点击 **▶ Ask** 在 Claude 中打开提示词，即可直接发送。带 *“我会粘贴……”* 的提示词会等你的输入。想要 1500+ 更多？hft.md 收集了 **[GitHub 上所有的 AI 交易提示词与技能](https://hft.md/prompts/)**，而 **[The Claude Quant Playbook](https://hft.md/claude-quant/)** 有 150 条经过测试的提示词。
 

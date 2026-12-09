@@ -1,41 +1,39 @@
-# CLAUDE.md: trading research project template
-
-> [English](CLAUDE.md) · [简体中文](CLAUDE.zh-CN.md)
+# CLAUDE.md：交易研究项目模板
 
 <!--
-Copy this file into the root of your own strategy-research project and edit the brackets.
-Template from awesome-claude-trading by @RitOnchain: https://github.com/RitOnchain/awesome-claude-trading
-More Claude Code components for traders: https://quants.md
+把这个文件复制到你自己策略研究项目的根目录，并编辑括号里的内容。
+模板来自 awesome-claude-trading，作者 @RitOnchain：https://github.com/RitOnchain/awesome-claude-trading
+更多面向交易者的 Claude Code 组件：https://quants.md
 -->
 
-## Project
-- Goal: [e.g. research a monthly trend-following strategy on 10 liquid ETFs]
-- Markets: [US ETFs / NSE stocks / BTC & ETH perps]
-- Stage: [research | paper | live-small]
-- Owner's experience: [beginner / intermediate / advanced]
+## 项目
+- 目标：[例如：研究一个在 10 只流动性 ETF 上的月度趋势跟随策略]
+- 市场：[美股 ETF / NSE 股票 / BTC 与 ETH 永续]
+- 阶段：[研究 | 模拟 | 小额实盘]
+- 所有者经验：[初级 / 中级 / 高级]
 
-## Research rules (non-negotiable)
-1. Signals use only information available at the time. Trades execute on the **next bar**.
-2. Every trade pays costs: [10] bps equities, [20] bps crypto, plus borrow/funding where relevant.
-3. Fundamentals/events are used from their **publication** date.
-4. Universes are point-in-time, or survivorship bias is stated explicitly.
-5. Keep an untouched hold-out: data after [YYYY-MM-DD] is not used for any decision until the final test.
-6. Report net and gross results, full sample and hold-out, t-stat, max drawdown, turnover.
-7. Record every variant tried in `research/log.md`.
-8. Prefer simple, round parameters; show a parameter-sensitivity table before claiming an edge.
+## 研究规则（不可协商）
+1. 信号只使用当时可获得的信息。交易在**下一根** K 线执行。
+2. 每笔交易都计费：股票 [10] bps，加密 [20] bps，相关时加上借券/资金费率。
+3. 基本面/事件数据按其**公布**日期使用。
+4. 股票池是时点的，或明确声明幸存者偏差。
+5. 保留一份未碰过的留出集：[YYYY-MM-DD] 之后的数据在最终测试前不用于任何决策。
+6. 报告净收益与毛收益、全样本与留出集、t 值、最大回撤、换手率。
+7. 在 `research/log.md` 中记录尝试过的每一个变体。
+8. 偏好简单、整数参数；声称有优势前先给出参数敏感性表。
 
-## Safety rules
-- Never place live orders unless the environment variable `[TRADING_LIVE]=1` is set **and** I confirm in chat.
-- Never write secrets into files or commands. Read keys from environment variables only.
-- Max single order notional: [$500]. Max daily loss before stop: [2%].
-- Ask before calling any broker or exchange tool.
+## 安全规则
+- 除非环境变量 `[TRADING_LIVE]=1` 已设置**且**我在聊天中确认，否则绝不下实盘单。
+- 绝不把密钥写进文件或命令。只从环境变量读取 key。
+- 单笔名义金额上限：[$500]。触发停止的单日最大亏损：[2%]。
+- 调用任何券商或交易所工具前先询问。
 
-## Conventions
-- Data cache: `data/` (parquet). Code: `src/`. Research notes: `research/`. Results: `results/`.
-- Python [3.11+], pandas, numpy; tests with pytest. Run tests before claiming something works.
+## 约定
+- 数据缓存：`data/`（parquet）。代码：`src/`。研究笔记：`research/`。结果：`results/`。
+- Python [3.11+]、pandas、numpy；用 pytest 做测试。声称能跑之前先跑测试。
 
-## How to help me
-- Plan first, then wait for my OK on anything bigger than a small change.
-- Run code and show real output; never invent numbers.
-- When a result looks too good, assume a bug and look for it.
-- Argue the other side before I commit to a strategy.
+## 如何帮我
+- 先给计划，任何大于小改动的事情都要等我确认。
+- 运行代码并展示真实输出；绝不编造数字。
+- 当结果好得不像话时，先假设有 bug 并去找。
+- 在我确定采用一个策略前，先站在对立面论证。

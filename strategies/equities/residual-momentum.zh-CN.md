@@ -2,7 +2,7 @@
 
 # 残差动量
 
-> [English](residual-momentum.md) · [简体中文](residual-momentum.zh-CN.md)
+> [English](residual-momentum.en.md) &nbsp;·&nbsp; [简体中文](residual-momentum.md)
 
 > **剥掉市场和因子噪音的动量；崩盘更少。**
 

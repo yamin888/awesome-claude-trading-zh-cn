@@ -1,123 +1,124 @@
-# 📈 Strategy library
+# 📈 策略库
 
-> [English](README.md) · [简体中文](README.zh-CN.md)
-
-**44 strategies** from published research, each rewritten in plain English with rules, data needs, failure modes, the original paper, the maths on [hft.md](https://hft.md), Claude Code tools on [quants.md](https://quants.md) and one-click **Ask Claude** prompts. **14** come with runnable Python in [`code/`](../code/README.md).
+**44 个策略**，全部取自已发表的研究，用大白话重写：规则、数据需求、失效方式、原始论文、[hft.md](https://hft.md) 上的数学、[quants.md](https://quants.md) 上的 Claude Code 工具，以及一键 **Ask Claude** 提示词。其中 **14 个**在 [`code/`](../code/README.zh-CN.md) 里有可运行的 Python。
 
 > [!IMPORTANT]
-> A strategy that worked in a paper is a **hypothesis**, not a money printer. Read [backtesting pitfalls](../backtesting/pitfalls.md) before you trust any number.
+> 一个「论文里有效」的策略只是**一个假设**，不是印钞机。在相信任何数字之前，先读[回测陷阱](../backtesting/pitfalls.zh-CN.md)。
 
-## How to read a strategy page
+> [!NOTE]
+> 本页为中文总览；各策略**正文仍为英文**（点击策略名进入）。完整的一键 Ask Claude 按钮见[英文版](README.zh-CN.md)。
 
-1. **The idea**: what it does, in one paragraph.
-2. **Why it might work**: the economic story. No story = probably data-mined.
-3. **Rules**: precise enough to code.
-4. **How it fails**: the part most people skip.
-5. **Ask Claude**: one click to get it explained, coded or attacked.
+## 如何阅读一个策略页
 
-## Families at a glance
+1. **想法**：它做什么，用一段话说清。
+2. **为什么可能有效**：背后的经济逻辑。讲不出故事 = 大概率是数据挖出来的。
+3. **规则**：精确到可以写代码。
+4. **如何失效**：大多数人会跳过的部分。
+5. **问 Claude**：一键让它解释、写代码或挑刺。
 
-| Family | What you're paid for | Examples |
+## 策略族一览
+
+| 策略族 | 你赚的是什么钱 | 例子 |
 |---|---|---|
-| Momentum / trend | Others under-react, then herd | [XS momentum](equities/cross-sectional-momentum.md), [TS momentum](multi-asset/time-series-momentum.md), [crypto trend](crypto/crypto-trend-following.md) |
-| Value / reversal | Others over-react | [Value](equities/value-book-to-market.md), [reversal](equities/short-term-reversal.md), [currency value](currencies/currency-value.md) |
-| Carry | Bearing crash risk | [FX carry](currencies/fx-carry.md), [commodity carry](commodities/commodity-term-structure.md), [funding basis](crypto/funding-rate-basis.md) |
-| Defensive / low risk | Others' leverage constraints | [Low vol](equities/low-volatility.md), [BAB](equities/betting-against-beta.md), [quality](equities/quality-profitability.md) |
-| Risk premia via options | Selling insurance | [Vol risk premium](options-volatility/volatility-risk-premium.md), [dispersion](options-volatility/dispersion-trading.md) |
-| Relative value / arbitrage | Providing liquidity | [Pairs](equities/pairs-trading.md), [PCA stat-arb](equities/pca-statistical-arbitrage.md), [market making](market-microstructure/market-making.md) |
-| Calendar / seasonal | (Contested) flows & behaviour | [Turn of month](equities/turn-of-the-month.md), [Halloween](multi-asset/halloween-sell-in-may.md) |
+| 动量 / 趋势 | 别人反应不足，然后从众 | [横截面动量](equities/cross-sectional-momentum.zh-CN.md)、[时间序列动量](multi-asset/time-series-momentum.zh-CN.md)、[加密趋势](crypto/crypto-trend-following.zh-CN.md) |
+| 价值 / 反转 | 别人反应过度 | [价值](equities/value-book-to-market.zh-CN.md)、[反转](equities/short-term-reversal.zh-CN.md)、[货币价值](currencies/currency-value.zh-CN.md) |
+| 套利（Carry） | 承担崩盘风险 | [外汇套利](currencies/fx-carry.zh-CN.md)、[商品套利](commodities/commodity-term-structure.zh-CN.md)、[资金费率基差](crypto/funding-rate-basis.zh-CN.md) |
+| 防御 / 低风险 | 别人的杠杆约束 | [低波动](equities/low-volatility.zh-CN.md)、[做空 Beta](equities/betting-against-beta.zh-CN.md)、[质量](equities/quality-profitability.zh-CN.md) |
+| 通过期权获取风险溢价 | 卖出保险 | [波动率风险溢价](options-volatility/volatility-risk-premium.zh-CN.md)、[离散度](options-volatility/dispersion-trading.zh-CN.md) |
+| 相对价值 / 套利 | 提供流动性 | [配对](equities/pairs-trading.zh-CN.md)、[PCA 统计套利](equities/pca-statistical-arbitrage.zh-CN.md)、[做市](market-microstructure/market-making.zh-CN.md) |
+| 日历 / 季节性 | （有争议的）资金流与行为 | [月末](equities/turn-of-the-month.zh-CN.md)、[万圣节效应](multi-asset/halloween-sell-in-may.zh-CN.md) |
 
-## [📊 Equities](equities/README.md)
+## [📊 股票](equities/README.zh-CN.md)
 
-| Strategy | In one line | Level | Code | Learn with Claude |
-|---|---|---|---|---|
-| [Cross-sectional momentum](equities/cross-sectional-momentum.md) | Buy the recent winners, sell the recent losers. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fcross-sectional-momentum.md%20and%20teach%20me%20the%20%22Cross-sectional%20momentum%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Short-term reversal](equities/short-term-reversal.md) | Last week's losers bounce, last week's winners give back. | 🟡 Intermediate | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fshort-term-reversal.md%20and%20teach%20me%20the%20%22Short-term%20reversal%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Value (book-to-market)](equities/value-book-to-market.md) | Cheap stocks have historically beaten expensive ones over long periods. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fvalue-book-to-market.md%20and%20teach%20me%20the%20%22Value%20%28book-to-market%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Size (small-cap premium)](equities/size-small-caps.md) | Smaller companies have historically earned more, with conditions. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fsize-small-caps.md%20and%20teach%20me%20the%20%22Size%20%28small-cap%20premium%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Low-volatility anomaly](equities/low-volatility.md) | Boring, calm stocks have delivered about the same return as wild ones, with less risk. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Flow-volatility.md%20and%20teach%20me%20the%20%22Low-volatility%20anomaly%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Betting against beta](equities/betting-against-beta.md) | Lever up the low-beta stocks, short the high-beta ones. | 🔴 Advanced | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fbetting-against-beta.md%20and%20teach%20me%20the%20%22Betting%20against%20beta%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Quality / gross profitability](equities/quality-profitability.md) | Profitable, stable, conservatively-financed companies outperform. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fquality-profitability.md%20and%20teach%20me%20the%20%22Quality%20%2F%20gross%20profitability%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Piotroski F-score](equities/piotroski-f-score.md) | A 9-point accounting checklist to separate good cheap stocks from value traps. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fpiotroski-f-score.md%20and%20teach%20me%20the%20%22Piotroski%20F-score%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Accrual anomaly](equities/accrual-anomaly.md) | Earnings backed by cash beat earnings made of accounting accruals. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Faccrual-anomaly.md%20and%20teach%20me%20the%20%22Accrual%20anomaly%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Asset-growth effect](equities/asset-growth.md) | Companies that bulk up their balance sheet fast tend to disappoint. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fasset-growth.md%20and%20teach%20me%20the%20%22Asset-growth%20effect%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [52-week-high momentum](equities/52-week-high.md) | Stocks near their 52-week high keep drifting up. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2F52-week-high.md%20and%20teach%20me%20the%20%2252-week-high%20momentum%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Post-earnings announcement drift (PEAD)](equities/post-earnings-drift.md) | After a big earnings surprise, the price keeps moving in the same direction for weeks. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fpost-earnings-drift.md%20and%20teach%20me%20the%20%22Post-earnings%20announcement%20drift%20%28PEAD%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Earnings-announcement premium](equities/earnings-announcement-premium.md) | Stocks earn unusually high returns in the weeks they report earnings. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fearnings-announcement-premium.md%20and%20teach%20me%20the%20%22Earnings-announcement%20premium%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Residual momentum](equities/residual-momentum.md) | Momentum with the market and factor noise stripped out; fewer crashes. | 🔴 Advanced | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fresidual-momentum.md%20and%20teach%20me%20the%20%22Residual%20momentum%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Industry / sector momentum](equities/industry-momentum.md) | Rotate into the sectors that have been leading. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Findustry-momentum.md%20and%20teach%20me%20the%20%22Industry%20%2F%20sector%20momentum%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Turn-of-the-month effect](equities/turn-of-the-month.md) | Most of the stock market's gains have clustered around month-end. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fturn-of-the-month.md%20and%20teach%20me%20the%20%22Turn-of-the-month%20effect%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Overnight vs intraday returns](equities/overnight-vs-intraday.md) | Where in the day do stock returns actually come from? | 🟡 Intermediate | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fovernight-vs-intraday.md%20and%20teach%20me%20the%20%22Overnight%20vs%20intraday%20returns%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Pairs trading](equities/pairs-trading.md) | When two twins drift apart, bet on them coming back together. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fpairs-trading.md%20and%20teach%20me%20the%20%22Pairs%20trading%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Statistical arbitrage with PCA](equities/pca-statistical-arbitrage.md) | Hedge out the market's hidden factors and trade what's left. | 🔴 Advanced | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fpca-statistical-arbitrage.md%20and%20teach%20me%20the%20%22Statistical%20arbitrage%20with%20PCA%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Short-interest signal](equities/short-interest.md) | Heavily shorted stocks tend to underperform; lightly shorted ones do fine. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fequities%2Fshort-interest.md%20and%20teach%20me%20the%20%22Short-interest%20signal%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
+| 策略 | 一句话 | 难度 | 代码 |
+|---|---|---|---|
+| [横截面动量](equities/cross-sectional-momentum.zh-CN.md) | 买入近期赢家，卖出近期输家。 | 🟢 入门 | ✅ |
+| [短期反转](equities/short-term-reversal.zh-CN.md) | 上周的输家反弹，上周的赢家回吐。 | 🟡 中级 | ✅ |
+| [价值（账面市值比）](equities/value-book-to-market.zh-CN.md) | 长期看，便宜的股票历史上跑赢昂贵的。 | 🟢 入门 | — |
+| [规模（小盘溢价）](equities/size-small-caps.zh-CN.md) | 历史上小公司赚得更多，但有条件。 | 🟢 入门 | — |
+| [低波动异象](equities/low-volatility.zh-CN.md) | 平淡、平静的股票，回报与剧烈波动的相当，风险却更低。 | 🟢 入门 | ✅ |
+| [做空 Beta](equities/betting-against-beta.zh-CN.md) | 加杠杆做多低 beta 股，做空高 beta 股。 | 🔴 高级 | ✅ |
+| [质量 / 毛利润](equities/quality-profitability.zh-CN.md) | 盈利、稳定、财务保守的公司跑赢。 | 🟡 中级 | — |
+| [Piotroski F 分数](equities/piotroski-f-score.zh-CN.md) | 9 分制财务清单，把便宜好股和价值陷阱分开。 | 🟢 入门 | — |
+| [应计异象](equities/accrual-anomaly.zh-CN.md) | 有现金支撑的盈利，胜过靠会计应计堆出来的。 | 🟡 中级 | — |
+| [资产增长效应](equities/asset-growth.zh-CN.md) | 快速膨胀资产负债表的公司往往令人失望。 | 🟡 中级 | — |
+| [52 周新高动量](equities/52-week-high.zh-CN.md) | 接近 52 周新高的股票会继续上漂。 | 🟢 入门 | — |
+| [盈余公告后漂移（PEAD）](equities/post-earnings-drift.zh-CN.md) | 大盈利意外后，价格会沿同一方向持续数周。 | 🟡 中级 | — |
+| [盈余公告溢价](equities/earnings-announcement-premium.zh-CN.md) | 股票在发布财报的那几周回报异常高。 | 🟡 中级 | — |
+| [残差动量](equities/residual-momentum.zh-CN.md) | 剥离市场与因子噪声后的动量；崩盘更少。 | 🔴 高级 | — |
+| [行业 / 板块动量](equities/industry-momentum.zh-CN.md) | 轮动到近期领涨的板块。 | 🟢 入门 | ✅ |
+| [月末效应](equities/turn-of-the-month.zh-CN.md) | 股市大部分涨幅集中在月末前后。 | 🟢 入门 | ✅ |
+| [隔夜 vs 日内收益](equities/overnight-vs-intraday.zh-CN.md) | 股票收益到底来自一天中的哪一时段？ | 🟡 中级 | ✅ |
+| [配对交易](equities/pairs-trading.zh-CN.md) | 当两个「双胞胎」跑偏时，押它们重新靠拢。 | 🟢 入门 | ✅ |
+| [基于 PCA 的统计套利](equities/pca-statistical-arbitrage.zh-CN.md) | 对冲掉市场隐藏因子，交易剩下的部分。 | 🔴 高级 | — |
+| [做空兴趣信号](equities/short-interest.zh-CN.md) | 被大量做空的股票往往落后；被少量做空的还好。 | 🟡 中级 | — |
 
-## [🌍 Multi-asset](multi-asset/README.md)
+## [🌍 多资产](multi-asset/README.zh-CN.md)
 
-| Strategy | In one line | Level | Code | Learn with Claude |
-|---|---|---|---|---|
-| [Time-series momentum (trend following)](multi-asset/time-series-momentum.md) | Each market on its own: long if it's been going up, short if down. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Ftime-series-momentum.md%20and%20teach%20me%20the%20%22Time-series%20momentum%20%28trend%20following%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Trend-filter asset allocation (10-month SMA)](multi-asset/trend-filter-asset-allocation.md) | Own each asset class only while it's above its 10-month average. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Ftrend-filter-asset-allocation.md%20and%20teach%20me%20the%20%22Trend-filter%20asset%20allocation%20%2810-month%20SMA%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Dual momentum](multi-asset/dual-momentum.md) | Pick the stronger of US vs world stocks, and only if it beats cash. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Fdual-momentum.md%20and%20teach%20me%20the%20%22Dual%20momentum%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Value + momentum everywhere](multi-asset/value-and-momentum-everywhere.md) | Combine cheapness and trend in every asset class; they hedge each other. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Fvalue-and-momentum-everywhere.md%20and%20teach%20me%20the%20%22Value%20%2B%20momentum%20everywhere%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Risk parity](multi-asset/risk-parity.md) | Balance risk, not dollars, across asset classes. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Frisk-parity.md%20and%20teach%20me%20the%20%22Risk%20parity%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Volatility-managed portfolios](multi-asset/volatility-targeting.md) | Take less risk when markets are wild, more when they're calm. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Fvolatility-targeting.md%20and%20teach%20me%20the%20%22Volatility-managed%20portfolios%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Halloween effect (“Sell in May”)](multi-asset/halloween-sell-in-may.md) | Stocks have earned most of their returns from November to April. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Fhalloween-sell-in-may.md%20and%20teach%20me%20the%20%22Halloween%20effect%20%28%E2%80%9CSell%20in%20May%E2%80%9D%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
+| 策略 | 一句话 | 难度 | 代码 |
+|---|---|---|---|
+| [时间序列动量（趋势跟踪）](multi-asset/time-series-momentum.zh-CN.md) | 每个市场独立判断：一直在涨就做多，在跌就做空。 | 🟢 入门 | ✅ |
+| [趋势过滤资产配置（10 个月均线）](multi-asset/trend-filter-asset-allocation.zh-CN.md) | 只有当某资产类别高于其 10 个月均线时才持有它。 | 🟢 入门 | ✅ |
+| [双动量](multi-asset/dual-momentum.zh-CN.md) | 在美国与世界股票中挑更强的一个，且必须跑赢现金才买。 | 🟢 入门 | ✅ |
+| [处处皆是价值 + 动量](multi-asset/value-and-momentum-everywhere.zh-CN.md) | 在每个资产类别里同时用便宜度和趋势；两者互相抵消风险。 | 🟡 中级 | — |
+| [风险平价](multi-asset/risk-parity.zh-CN.md) | 跨资产类别平衡风险，而不是平衡金额。 | 🟢 入门 | ✅ |
+| [波动率管理组合](multi-asset/volatility-targeting.zh-CN.md) | 市场剧烈时少承担风险，平静时多承担。 | 🟢 入门 | ✅ |
+| [万圣节效应（「五月卖出」）](multi-asset/halloween-sell-in-may.zh-CN.md) | 股票的大部分收益来自 11 月到次年 4 月。 | 🟢 入门 | — |
 
-## [🛢️ Commodities](commodities/README.md)
+## [🛢️ 商品](commodities/README.zh-CN.md)
 
-| Strategy | In one line | Level | Code | Learn with Claude |
-|---|---|---|---|---|
-| [Commodity carry (term structure)](commodities/commodity-term-structure.md) | Buy commodities in backwardation, short those in contango. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcommodities%2Fcommodity-term-structure.md%20and%20teach%20me%20the%20%22Commodity%20carry%20%28term%20structure%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Commodity momentum](commodities/commodity-momentum.md) | Commodities that have been rising tend to keep rising for a while. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcommodities%2Fcommodity-momentum.md%20and%20teach%20me%20the%20%22Commodity%20momentum%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Commodity skewness](commodities/commodity-skewness.md) | Short the lottery-ticket commodities, buy the ones with negative skew. | 🔴 Advanced | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcommodities%2Fcommodity-skewness.md%20and%20teach%20me%20the%20%22Commodity%20skewness%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
+| 策略 | 一句话 | 难度 | 代码 |
+|---|---|---|---|
+| [商品套利（期限结构）](commodities/commodity-term-structure.zh-CN.md) | 买入现货升水（backwardation）的商品，做空期货升水（contango）的。 | 🟡 中级 | — |
+| [商品动量](commodities/commodity-momentum.zh-CN.md) | 持续上涨的商品往往还会再涨一段时间。 | 🟢 入门 | — |
+| [商品偏度](commodities/commodity-skewness.zh-CN.md) | 做空「彩票型」商品，买入负偏度的商品。 | 🔴 高级 | — |
 
-## [💱 Currencies](currencies/README.md)
+## [💱 外汇](currencies/README.zh-CN.md)
 
-| Strategy | In one line | Level | Code | Learn with Claude |
-|---|---|---|---|---|
-| [FX carry trade](currencies/fx-carry.md) | Borrow in low-interest currencies, invest in high-interest ones. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcurrencies%2Ffx-carry.md%20and%20teach%20me%20the%20%22FX%20carry%20trade%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Dollar carry](currencies/dollar-carry.md) | Go long or short the dollar depending on the US rate gap. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcurrencies%2Fdollar-carry.md%20and%20teach%20me%20the%20%22Dollar%20carry%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Currency momentum](currencies/currency-momentum.md) | Currencies that have been appreciating tend to continue. | 🟢 Beginner | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcurrencies%2Fcurrency-momentum.md%20and%20teach%20me%20the%20%22Currency%20momentum%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Currency value (PPP)](currencies/currency-value.md) | Buy currencies that are cheap versus their fair value, sell the expensive ones. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcurrencies%2Fcurrency-value.md%20and%20teach%20me%20the%20%22Currency%20value%20%28PPP%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
+| 策略 | 一句话 | 难度 | 代码 |
+|---|---|---|---|
+| [外汇套利交易](currencies/fx-carry.zh-CN.md) | 借入低利率货币，投资高利率货币。 | 🟢 入门 | — |
+| [美元套利](currencies/dollar-carry.zh-CN.md) | 根据美国利差做多或做空美元。 | 🟡 中级 | — |
+| [货币动量](currencies/currency-momentum.zh-CN.md) | 持续升值的货币往往会继续升值。 | 🟢 入门 | — |
+| [货币价值（PPP）](currencies/currency-value.zh-CN.md) | 买入相对公允价值的便宜货币，卖出昂贵的。 | 🟡 中级 | — |
 
-## [🎢 Options & volatility](options-volatility/README.md)
+## [🎢 期权与波动率](options-volatility/README.zh-CN.md)
 
-| Strategy | In one line | Level | Code | Learn with Claude |
-|---|---|---|---|---|
-| [Volatility risk premium (put writing)](options-volatility/volatility-risk-premium.md) | Options are usually priced for more movement than actually happens; sellers collect the gap. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Foptions-volatility%2Fvolatility-risk-premium.md%20and%20teach%20me%20the%20%22Volatility%20risk%20premium%20%28put%20writing%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [VIX futures basis](options-volatility/vix-futures-basis.md) | Trade the gap between VIX futures and the spot VIX. | 🔴 Advanced | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Foptions-volatility%2Fvix-futures-basis.md%20and%20teach%20me%20the%20%22VIX%20futures%20basis%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Dispersion trading](options-volatility/dispersion-trading.md) | Sell index volatility, buy single-stock volatility: a bet on correlation. | 🔴 Advanced | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Foptions-volatility%2Fdispersion-trading.md%20and%20teach%20me%20the%20%22Dispersion%20trading%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
+| 策略 | 一句话 | 难度 | 代码 |
+|---|---|---|---|
+| [波动率风险溢价（卖出 put）](options-volatility/volatility-risk-premium.zh-CN.md) | 期权定价通常假设的波动比实际发生的大；卖方赚这个差价。 | 🟡 中级 | — |
+| [VIX 期货基差](options-volatility/vix-futures-basis.zh-CN.md) | 交易 VIX 期货与现货 VIX 之间的价差。 | 🔴 高级 | — |
+| [离散度交易](options-volatility/dispersion-trading.zh-CN.md) | 卖出指数波动率、买入个股波动率：押注相关性。 | 🔴 高级 | — |
 
-## [🪙 Crypto](crypto/README.md)
+## [🪙 加密](crypto/README.zh-CN.md)
 
-| Strategy | In one line | Level | Code | Learn with Claude |
-|---|---|---|---|---|
-| [Crypto trend following](crypto/crypto-trend-following.md) | Ride Bitcoin and Ethereum when they trend, step aside when they don't. | 🟢 Beginner | ✅ | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcrypto%2Fcrypto-trend-following.md%20and%20teach%20me%20the%20%22Crypto%20trend%20following%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Crypto factors (size, momentum)](crypto/crypto-cross-sectional-factors.md) | Small coins and recent winners have earned premia in the cross-section of crypto. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcrypto%2Fcrypto-cross-sectional-factors.md%20and%20teach%20me%20the%20%22Crypto%20factors%20%28size%2C%20momentum%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Funding-rate carry / cash-and-carry basis](crypto/funding-rate-basis.md) | Hold spot, short the perpetual, collect funding. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fcrypto%2Ffunding-rate-basis.md%20and%20teach%20me%20the%20%22Funding-rate%20carry%20%2F%20cash-and-carry%20basis%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
+| 策略 | 一句话 | 难度 | 代码 |
+|---|---|---|---|
+| [加密趋势跟踪](crypto/crypto-trend-following.zh-CN.md) | 比特币和以太坊有趋势时顺势持有，没有趋势时离场观望。 | 🟢 入门 | ✅ |
+| [加密因子（规模、动量）](crypto/crypto-cross-sectional-factors.zh-CN.md) | 在加密资产的横截面上，小币和近期赢家曾获得过溢价。 | 🟡 中级 | — |
+| [资金费率套利 / 现货与合约基差](crypto/funding-rate-basis.zh-CN.md) | 持有现货、做空永续合约，收取资金费。 | 🟡 中级 | — |
 
-## [⚡ Market microstructure & HFT](market-microstructure/README.md)
+## [⚡ 市场微观结构与高频交易](market-microstructure/README.zh-CN.md)
 
-| Strategy | In one line | Level | Code | Learn with Claude |
-|---|---|---|---|---|
-| [Market making (Avellaneda–Stoikov)](market-microstructure/market-making.md) | Quote both sides, earn the spread, manage your inventory. | 🔴 Advanced | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmarket-microstructure%2Fmarket-making.md%20and%20teach%20me%20the%20%22Market%20making%20%28Avellaneda%E2%80%93Stoikov%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Order-flow / order-book imbalance](market-microstructure/order-book-imbalance.md) | More buy pressure at the top of the book tends to precede upticks. | 🔴 Advanced | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmarket-microstructure%2Forder-book-imbalance.md%20and%20teach%20me%20the%20%22Order-flow%20%2F%20order-book%20imbalance%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Optimal execution (VWAP / implementation shortfall)](market-microstructure/optimal-execution.md) | How to buy a big position without moving the price against yourself. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmarket-microstructure%2Foptimal-execution.md%20and%20teach%20me%20the%20%22Optimal%20execution%20%28VWAP%20%2F%20implementation%20shortfall%29%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
-| [Prediction-market mispricing](market-microstructure/prediction-market-mispricing.md) | Prices are probabilities: trade when your probability is better. | 🟡 Intermediate | — | [Ask Claude](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmarket-microstructure%2Fprediction-market-mispricing.md%20and%20teach%20me%20the%20%22Prediction-market%20mispricing%22%20strategy%20simply%2C%20with%20one%20numeric%20example%2C%20then%20quiz%20me.) |
+| 策略 | 一句话 | 难度 | 代码 |
+|---|---|---|---|
+| [做市（Avellaneda–Stoikov）](market-microstructure/market-making.zh-CN.md) | 双边报价，赚取买卖价差，管理好库存。 | 🔴 高级 | — |
+| [订单流 / 订单簿失衡](market-microstructure/order-book-imbalance.zh-CN.md) | 盘口顶部的买盘压力更多，往往先于上涨出现。 | 🔴 高级 | — |
+| [最优执行（VWAP / 实施落差）](market-microstructure/optimal-execution.zh-CN.md) | 如何买入一个大仓位又不把价格推高。 | 🟡 中级 | — |
+| [预测市场错价](market-microstructure/prediction-market-mispricing.zh-CN.md) | 价格就是概率：当你的概率更优时交易。 | 🟡 中级 | — |
 
 > [!TIP]
-> **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  
-> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · maths in 3D at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**
+> **觉得有用？** 我几乎每天都在 𝕏 上发布一个新的免费量化 / Claude 交易资源。  
+> [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学在 **[hft.md](https://hft.md)** · Claude Code 工具在 **[quants.md](https://quants.md)**
 
 ---
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 
-<sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
+<sub>由 <a href="https://x.com/RitOnchain">@RitOnchain</a> 制作 · 在 <a href="https://hft.md">hft.md</a> 学数学 · Claude Code 交易工具在 <a href="https://quants.md">quants.md</a> · 仅供教育，非投资建议</sub>
 
 </div>

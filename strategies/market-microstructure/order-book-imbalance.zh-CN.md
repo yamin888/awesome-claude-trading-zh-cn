@@ -2,7 +2,7 @@
 
 # 订单流 / 订单簿失衡
 
-> [English](order-book-imbalance.md) · [简体中文](order-book-imbalance.zh-CN.md)
+> [English](order-book-imbalance.en.md) &nbsp;·&nbsp; [简体中文](order-book-imbalance.md)
 
 > **订单簿顶部买单压力更大，往往预示价格上涨。**
 

@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.zh-CN.md) · [English](guardrails.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](guardrails.en.md)</sub>
 
 # 🛡️ 护栏：在你发话之前，让 Claude 只做模拟盘
 

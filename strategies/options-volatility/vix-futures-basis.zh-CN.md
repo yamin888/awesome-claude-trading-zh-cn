@@ -2,7 +2,7 @@
 
 # VIX 期货基差
 
-> [English](vix-futures-basis.md) · [简体中文](vix-futures-basis.zh-CN.md)
+> [English](vix-futures-basis.en.md) &nbsp;·&nbsp; [简体中文](vix-futures-basis.md)
 
 > **交易 VIX 期货和现货 VIX 之间的差距。**
 

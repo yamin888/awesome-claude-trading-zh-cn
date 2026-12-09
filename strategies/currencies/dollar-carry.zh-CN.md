@@ -2,7 +2,7 @@
 
 # 美元 carry
 
-> [English](dollar-carry.md) · [简体中文](dollar-carry.zh-CN.md)
+> [English](dollar-carry.en.md) &nbsp;·&nbsp; [简体中文](dollar-carry.md)
 
 > **根据美国利差决定做多还是做空美元。**
 

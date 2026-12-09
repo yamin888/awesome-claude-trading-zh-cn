@@ -2,7 +2,7 @@
 
 # Piotroski F 分数
 
-> [English](piotroski-f-score.md) · [简体中文](piotroski-f-score.zh-CN.md)
+> [English](piotroski-f-score.en.md) &nbsp;·&nbsp; [简体中文](piotroski-f-score.md)
 
 > **用一个 9 分的会计清单，把好的便宜股和价值陷阱分开。**
 

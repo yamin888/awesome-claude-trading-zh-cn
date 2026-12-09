@@ -1,4 +1,4 @@
-<sub>[学习资源](README.zh-CN.md) · [English](courses-and-videos.md)</sub>
+<sub>[学习资源](README.zh-CN.md) · [English](courses-and-videos.en.md)</sub>
 
 # 🎓 课程与视频
 

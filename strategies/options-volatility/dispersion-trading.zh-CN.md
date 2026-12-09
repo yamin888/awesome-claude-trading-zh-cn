@@ -2,7 +2,7 @@
 
 # 离散度交易
 
-> [English](dispersion-trading.md) · [简体中文](dispersion-trading.zh-CN.md)
+> [English](dispersion-trading.en.md) &nbsp;·&nbsp; [简体中文](dispersion-trading.md)
 
 > **卖出指数波动率，买入个股波动率：一个关于相关性的赌注。**
 

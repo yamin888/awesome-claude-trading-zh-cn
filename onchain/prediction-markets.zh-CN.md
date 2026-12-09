@@ -1,4 +1,4 @@
-<sub>[链上量化](README.zh-CN.md) · [English](prediction-markets.md)</sub>
+<sub>[链上量化](README.zh-CN.md) · [English](prediction-markets.en.md)</sub>
 
 # 🎲 预测市场
 
