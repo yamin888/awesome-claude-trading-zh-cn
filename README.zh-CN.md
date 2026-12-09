@@ -13,6 +13,12 @@
 
 <br/>
 
+<h1>Awesome Claude Trading · 中文版</h1>
+
+**用 Claude 从零学量化交易** · 44 篇策略 · 13 个可运行回测 · 100 条提示词 · 术语表 · 学习地图 —— 全中文免费教程
+
+<br/>
+
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-claude-trading)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-claude-trading/stargazers)
 [![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](strategies/README.zh-CN.md)
